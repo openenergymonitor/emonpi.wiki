@@ -1,6 +1,4 @@
-## **emonPi / emonBase Features & change log**
-
-The emonSD is a pre-built SD card for the Raspberry Pi to run as an emonPi / emonBase
+The emonSD is a pre-built SD card for Raspberry Pi running as an emonPi / emonBase. 
 
 Image build versions can be identified by file in `/boot` partition:
 
