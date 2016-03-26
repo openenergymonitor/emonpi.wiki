@@ -2,9 +2,11 @@
 
 The emonSD is a pre-built SD card for the Raspberry Pi to run as an emonPi / emonBase
 
-Image build versions can be identified by file in /boot partition:
+Image build versions can be identified by file in `/boot` partition:
 
-<pre>$ sudo ls /boot | grep emonSD</pre>
+`sudo ls /boot | grep emonSD`
+
+Identifier file is in boot (FAT) partition so it can easily be read by all OS's for quick identification
 
 **​All images have: **
 
@@ -12,19 +14,20 @@ Image build versions can be identified by file in /boot partition:
 *   4GB min SD card size
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
-**March 16 - RC2 (yet to be released!) **
+**March 26th - RC2**
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) 
-*   Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
+*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
 *   Emoncms V9.4 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
 *   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub)
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
 *   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red)
 *   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab)
 *   Mosquitto MQTT server V1.4.8 with authentication (port open) 
+*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 *   [Emoncms Wifi module](http://github.com/emoncms/wifi) - bug fixes: support for open-networks + SSID with spaces 
 *   [Support for HiLink GSM 3G USB dongle](http://github.com/openenergymonitor/huawei-hilink-status)
-*   [Beta Support for enabling wifiAP](https://github.com/openenergymonitor/emonpi/blob/master/wifiAP/wifiAP.md) `sudo wifiAP start | stop'
+*   [Beta Support for enabling wifiAP](https://github.com/openenergymonitor/emonpi/blob/master/wifiAP/wifiAP.md) `sudo wifiAP start | stop`
 *   emonPi LCD now displays signal strength from GSM HiLink dongle if connected 
 *   emonPi LCD script overhauled, much snappier page changing, bootup hang issue fixed 
 *   emonPi LCD now logs to /var/log/emonpilcd/emonpilcd
@@ -32,6 +35,7 @@ Image build versions can be identified by file in /boot partition:
 *   [Emoncms Graph vis module](https://github.com/emoncms/graph) included and set as default feedviewer
 *   service-runner extended to include emonPi update as well as backup import/export. Real-time logviewer and responsive emonPi update starting
 *   [Backup & restore module fixes](https://github.com/emoncms/backup) Fix 20Mb import file PHP upload limit removed
+* Service-runner method for executing backup imports, exports and update process​
 
 **[emonSD-20Feb16 - RC1 ](https://openenergymonitor.org/emon/node/12212)**
 
@@ -40,7 +44,10 @@ Image build versions can be identified by file in /boot partition:
 *   NodeRED 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
+*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+
 *   Includes service-runner method for executing backup imports, exports and update process​
+* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 **[emonSD-16Feb16 - Beta2](http://openenergymonitor.org/emon/node/12189)**
 
@@ -49,6 +56,8 @@ Image build versions can be identified by file in /boot partition:
 *   NodeRED 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
+* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+
 
 **[emonSD-12Feb16 - Alpha1](http://openenergymonitor.org/emon/node/12164)**​
 
@@ -57,6 +66,8 @@ Image build versions can be identified by file in /boot partition:
 *   NodeRED 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
+* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+
 
 **[emonSD-22Dec15 - Beta1](http://openenergymonitor.org/emon/node/11799)**
 
