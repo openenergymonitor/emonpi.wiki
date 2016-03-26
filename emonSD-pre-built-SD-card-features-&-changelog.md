@@ -21,9 +21,9 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   Emoncms V9.4 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
 *   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub)
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
-*   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) `user,pass:emonpi,emonpi2016`
-*   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) `user,pass:pi,emonpi2016`
-*   Mosquitto MQTT server V1.4.8 with authentication (port open) `user,pass:emonpi,emonpimqtt2016`
+*   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
+*   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
+*   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
 *   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 *   [Emoncms Wifi module](http://github.com/emoncms/wifi) - bug fixes: support for open-networks + SSID with spaces 
 *   [Support for HiLink GSM 3G USB dongle](http://github.com/openenergymonitor/huawei-hilink-status)
