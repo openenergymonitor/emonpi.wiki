@@ -12,7 +12,7 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   4GB min SD card size
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
-**March 29th - RC2**
+**[March 29th - RC2](https://openenergymonitor.org/emon/node/12437)**
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
 *   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
