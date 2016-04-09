@@ -17,7 +17,7 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
 *   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
 *   Emoncms V9.4 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
-*   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub)
+*   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
 *   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
 *   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
