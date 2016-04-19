@@ -4,15 +4,20 @@ Image build versions can be identified by file in `/boot` partition:
 
 `sudo ls /boot | grep emonSD`
 
-Identifier file is in boot (FAT) partition so it can easily be read by all OS's for quick identification
-
 **​All images have: **
 
 *   Read-only root file -system
 *   4GB min SD card size
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
-**[March 29th - RC2](https://openenergymonitor.org/emon/node/12437)**
+**See [User Guide Website](http://guide.openenergymonitor.org) for setup instructions.**
+
+***
+
+**March 29th - RC2: [Download](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
+
+MD5 Checksum (zip): 15e5fef75dd9729c13ef9f9de1a290b2
+MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
 *   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
@@ -35,6 +40,8 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   [Backup & restore module fixes](https://github.com/emoncms/backup) Fix 20Mb import file PHP upload limit removed
 * Service-runner method for executing backup imports, exports and update process​
 
+***
+
 **[emonSD-20Feb16 - RC1 ](https://openenergymonitor.org/emon/node/12212)**
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) 
@@ -47,6 +54,8 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   Includes service-runner method for executing backup imports, exports and update process​
 * Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
+***
+
 **[emonSD-16Feb16 - Beta2](http://openenergymonitor.org/emon/node/12189)**
 
 *   **​**Based on RASPBIAN JESSIE LITE (2015-11-21) 
@@ -56,6 +65,7 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   ​Mosquitto MQTT with authentication (port open) 
 * Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
+***
 
 **[emonSD-12Feb16 - Alpha1](http://openenergymonitor.org/emon/node/12164)**​
 
@@ -66,6 +76,7 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   ​Mosquitto MQTT with authentication (port open) 
 * Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
+***
 
 **[emonSD-22Dec15 - Beta1](http://openenergymonitor.org/emon/node/11799)**
 
@@ -76,12 +87,16 @@ Identifier file is in boot (FAT) partition so it can easily be read by all OS's 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
 
+***
+
 **[emonSD-17Jun15](https://openenergymonitor.org/emon/node/10729)**
 
 *   Shipped on all emonPi's Jun15-March16
 *   Emoncms V8 
 *   2015-05-05 version of Raspbian 
 *   Mosquitto MQTT with no authentication (port closed) **​**
+
+***
 
 **emonpi-28may2015**
 
