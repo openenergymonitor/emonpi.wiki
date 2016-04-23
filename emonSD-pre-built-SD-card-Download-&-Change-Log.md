@@ -12,9 +12,13 @@ Image build versions can be identified by file in `/boot` partition:
 
 ***
 
-**To write image download to SD card see [Raspberry Pi guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)**
+### [Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
 
-**See [User Guide Website](http://guide.openenergymonitor.org) for setup instructions.**
+or
+
+### Download & flash to SD card (see [Raspberry Pi guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md))
+
+### [User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
 ***
 
