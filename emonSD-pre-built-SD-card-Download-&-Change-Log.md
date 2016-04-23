@@ -10,14 +10,20 @@ Image build versions can be identified by file in `/boot` partition:
 *   4GB min SD card size
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
+***
+
+**To write image download to SD card see [Raspberry Pi guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)**
+
 **See [User Guide Website](http://guide.openenergymonitor.org) for setup instructions.**
 
 ***
 
-**March 29th - RC2: [Download](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
+**March 29th - RC2: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
 
+```
 MD5 Checksum (zip): 15e5fef75dd9729c13ef9f9de1a290b2
 MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
+```
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
 *   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
