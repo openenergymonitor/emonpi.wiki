@@ -114,3 +114,11 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   Emoncms V8
 *   Shipped with first batch of Kickstarter backer units 
 *   Shipped on emonpi's May15-June15
+
+***
+
+# Development 
+
+Changes in progress for the next image:
+
+- Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
