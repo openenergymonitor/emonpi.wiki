@@ -121,4 +121,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 Changes in progress for the next image:
 
+[forum discussion[(https://openenergymonitor.org/emon/node/12566)
 - Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
+- Symlink `fstab` in emonpi repo to `/etc/fstab` to allow updating 
+- Reduce garbage in /var/log/messages but to Raspbian bug 
+- Fix log rotate 
+- RasPi3 SSHD fix
