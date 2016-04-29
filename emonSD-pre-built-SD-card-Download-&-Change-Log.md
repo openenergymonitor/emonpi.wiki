@@ -136,7 +136,7 @@ MD5 Checksum (.img): xxx
 *   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
 
 New Changes 
-[forum discussion[(https://openenergymonitor.org/emon/node/12566)
+[forum discussion](https://openenergymonitor.org/emon/node/12566)
 * Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
 * Symlink `fstab` in emonpi repo to `/etc/fstab` to allow updating 
 * Reduce garbage in /var/log/messages but to Raspbian bug 
