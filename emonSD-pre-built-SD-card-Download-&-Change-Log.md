@@ -127,3 +127,4 @@ Changes in progress for the next image:
 - Reduce garbage in /var/log/messages but to Raspbian bug 
 - Fix log rotate 
 - RasPi3 SSHD fix
+- Fix language pack support (install gettext & locales)
