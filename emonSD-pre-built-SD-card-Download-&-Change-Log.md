@@ -119,13 +119,28 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 # Development 
 
-Changes in progress for the next image:
+Changes in progress for the next image 29Apr16:
 
+```
+MD5 Checksum (zip): xxx
+MD5 Checksum (.img): xxx
+```
+
+*   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
+*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
+*   Emoncms V9.5.1 | 2016.04.28 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
+*   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
+*   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
+*   [NodeRED 13.4 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
+*   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
+*   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
+
+New Changes 
 [forum discussion[(https://openenergymonitor.org/emon/node/12566)
-- Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
-- Symlink `fstab` in emonpi repo to `/etc/fstab` to allow updating 
-- Reduce garbage in /var/log/messages but to Raspbian bug 
-- Fix log rotate 
-- RasPi3 SSHD fix
-- Fix language pack support (install gettext & locales)
-- Fix node-RED flows to survive update cycle 
+* Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
+* Symlink `fstab` in emonpi repo to `/etc/fstab` to allow updating 
+* Reduce garbage in /var/log/messages but to Raspbian bug 
+* Fix log rotate to includue all log files to ensure /var/log does not fill up
+* RasPi3 SSHD fix
+* Fix language pack support (install gettext & locales)
+* Fix node-RED flows to survive update cycle 
