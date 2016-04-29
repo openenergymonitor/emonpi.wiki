@@ -128,3 +128,4 @@ Changes in progress for the next image:
 - Fix log rotate 
 - RasPi3 SSHD fix
 - Fix language pack support (install gettext & locales)
+- Fix node-RED flows to survive update cycle 
