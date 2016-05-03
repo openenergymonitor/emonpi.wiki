@@ -119,11 +119,11 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 # Development 
 
-Changes in progress for the next image 29Apr16:
+Changes in progress for the next image emonSD-03May16:
 
 ```
 MD5 Checksum (zip): xxx
-MD5 Checksum (.img): xxx
+MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
 ```
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
