@@ -24,7 +24,7 @@ or
 
 
 
-**May 16th 2016 - RELEASE: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-03May16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
+**May 16th 2016 - RELEASE: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)**
 
 ```
 MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
