@@ -36,7 +36,7 @@ MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
 *   Emoncms V9.5.1 | 2016.04.28 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
 *   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
-*   [NodeRED 13.4 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
+*   [NodeRED 13.4 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:1880* `user,pass:emonpi,emonpi2016`
 *   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
 *   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
 
@@ -67,7 +67,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   Emoncms V9.4 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
 *   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
-*   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
+*   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:1880* `user,pass:emonpi,emonpi2016`
 *   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
 *   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
 *   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
