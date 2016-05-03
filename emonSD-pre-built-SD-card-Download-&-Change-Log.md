@@ -145,3 +145,4 @@ New Changes
 * Fix language pack support (install gettext & locales), language setting in 'Account' now works out the box 
 * Fix node-RED flows to survive update cycle 
 * Trim SD card to fit on all (or majority!) of 4GB SD cards, shop pre-built SD cards included with emonPi / emonBase will be 8GB with ~/data partition expanded accordingly. 
+* Generate new SSH keys
