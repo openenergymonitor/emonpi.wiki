@@ -119,7 +119,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 # Development 
 
-Changes in progress for the next image emonSD-03May16:
+Changes in progress for the next image emonSD-03May16 (1.7GB):
 
 ```
 MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
