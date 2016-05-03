@@ -122,7 +122,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 Changes in progress for the next image emonSD-03May16:
 
 ```
-MD5 Checksum (zip): xxx
+MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
 MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
 ```
 
