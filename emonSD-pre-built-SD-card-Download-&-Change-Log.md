@@ -22,6 +22,40 @@ or
 
 ***
 
+
+
+**May 16th 2016 - RELEASE: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-03May16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
+emonSD-03May16 (1.7GB):
+
+```
+MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
+MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
+```
+
+*   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
+*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
+*   Emoncms V9.5.1 | 2016.04.28 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
+*   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
+*   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
+*   [NodeRED 13.4 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
+*   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
+*   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
+
+New Changes 
+[forum discussion](https://openenergymonitor.org/emon/node/12566)
+* Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
+* Symlink `fstab` in emonpi repo to `/etc/fstab` to allow updating 
+* Reduce garbage in /var/log/messages but to Raspbian bug 
+* Fix log rotate to includue all log files to ensure /var/log does not fill up
+* RasPi3 SSHD fix
+* Fix language pack support (install gettext & locales), language setting in 'Account' now works out the box 
+* Fix node-RED flows to survive update cycle 
+* Trim SD card (allow 60mB of unallocated partition) to fit on all (or majority) of 4GB SD cards, shop pre-built SD cards included with emonPi / emonBase will be 8GB with ~/data partition expanded accordingly. 
+* Generate new SSH keys
+
+
+***
+
 **March 29th - RC2: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
 
 ```
@@ -119,30 +153,4 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 # Development 
 
-Changes in progress for the next image emonSD-03May16 (1.7GB):
-
-```
-MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
-MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
-```
-
-*   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
-*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
-*   Emoncms V9.5.1 | 2016.04.28 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
-*   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
-*   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
-*   [NodeRED 13.4 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:18880* `user,pass:emonpi,emonpi2016`
-*   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
-*   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
-
-New Changes 
-[forum discussion](https://openenergymonitor.org/emon/node/12566)
-* Append `gpu_mem=16` to `/boot/config.txt` to give us more RAM at expense of GPU
-* Symlink `fstab` in emonpi repo to `/etc/fstab` to allow updating 
-* Reduce garbage in /var/log/messages but to Raspbian bug 
-* Fix log rotate to includue all log files to ensure /var/log does not fill up
-* RasPi3 SSHD fix
-* Fix language pack support (install gettext & locales), language setting in 'Account' now works out the box 
-* Fix node-RED flows to survive update cycle 
-* Trim SD card (allow 60mB of unallocated partition) to fit on all (or majority) of 4GB SD cards, shop pre-built SD cards included with emonPi / emonBase will be 8GB with ~/data partition expanded accordingly. 
-* Generate new SSH keys
+Changes in progress for the next image:
