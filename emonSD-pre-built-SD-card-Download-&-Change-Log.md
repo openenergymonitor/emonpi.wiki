@@ -30,7 +30,7 @@ MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
 ```
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
-*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
+*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://blog.openenergymonitor.org/2016/03/raspberry-pi-3/))
 *   Emoncms V9.5.1 | 2016.04.28 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
 *   emonHub [emon-pi variant](https://github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
@@ -61,7 +61,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 ```
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
-*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://openenergymonitor.org/emon/node/12311))
+*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://blog.openenergymonitor.org/2016/03/raspberry-pi-3/))
 *   Emoncms V9.4 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
 *   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
 *   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
