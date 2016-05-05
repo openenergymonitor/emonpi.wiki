@@ -22,7 +22,7 @@ or
 
 ***
 
-**emonSD-03May16- RELEASE: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)** 
+**emonSD-03May16- RELEASE: [Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)** 
 
 ```
 MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
