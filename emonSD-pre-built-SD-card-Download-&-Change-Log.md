@@ -1,13 +1,23 @@
 The emonSD is a pre-built SD card for Raspberry Pi running as an emonPi / emonBase. 
 
-Image build versions can be identified by file in `/boot` partition:
+### Identify Image Version
 
-`sudo ls /boot | grep emonSD`
+Image build versions can be identified in two ways: 
+
+#### 1. emonPi LCD
+
+View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
+
+#### 2. /boot partition 
+
+Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
+
+`$ sudo ls /boot | grep emonSD`
 
 **​All images have: **
 
 *   Read-only root file -system
-*   4GB min SD card size
+*   4GB min SD card size (shop bought emonSD cards are expanded to 8GB)
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
 ***
