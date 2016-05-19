@@ -32,7 +32,9 @@ or
 
 ***
 
-**emonSD-03May16- RELEASE: [Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)** 
+### emonSD-03May16- RELEASE
+
+[Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)
 
 ```
 MD5 Checksum (zip): d102aff6dafd89d2e4d3209eee964251
@@ -63,7 +65,9 @@ New Changes
 
 ***
 
-**March 29th - RC2: [Download (1.7GB)](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437)**
+### March 29th - RC2
+
+[Download (1.7GB)](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437
 
 ```
 MD5 Checksum (zip): 15e5fef75dd9729c13ef9f9de1a290b2
@@ -93,7 +97,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-**[emonSD-20Feb16 - RC1 ](https://openenergymonitor.org/emon/node/12212)**
+### emonSD-20Feb16 - RC1 
+
+[Forum thread](https://openenergymonitor.org/emon/node/12212)
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) 
 *   LightWave RF OOK
@@ -107,7 +113,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-**[emonSD-16Feb16 - Beta2](http://openenergymonitor.org/emon/node/12189)**
+### emonSD-16Feb16 - Beta2
+
+[Forum Thread](http://openenergymonitor.org/emon/node/12189)
 
 *   **​**Based on RASPBIAN JESSIE LITE (2015-11-21) 
 *   LightWave RF OOK
@@ -118,7 +126,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-**[emonSD-12Feb16 - Alpha1](http://openenergymonitor.org/emon/node/12164)**​
+### emonSD-12Feb16 - Alpha1
+
+[Forum Thread](http://openenergymonitor.org/emon/node/12164)
 
 *   Based on RASPBIAN JESSIE LITE (2015-11-21) 
 *   LightWave RF OOK
@@ -129,7 +139,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-**[emonSD-22Dec15 - Beta1](http://openenergymonitor.org/emon/node/11799)**
+### emonSD-22Dec15 - Beta1
+
+[Forum Thread](http://openenergymonitor.org/emon/node/11799)
 
 *   Based on minibian lightweight Jessie (12-11-15) 
 *   Includes node module 
@@ -140,7 +152,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-**[emonSD-17Jun15](https://openenergymonitor.org/emon/node/10729)**
+### emonSD-17Jun15
+
+[Forum Thread](https://openenergymonitor.org/emon/node/10729)
 
 *   Shipped on all emonPi's Jun15-March16
 *   Emoncms V8 
@@ -149,7 +163,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-**emonpi-28may2015**
+### emonpi-28may2015
 
 *   First emonPi release
 *   Emoncms V8
