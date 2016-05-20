@@ -67,7 +67,7 @@ New Changes
 
 ### March 29th - RC2
 
-[Download (1.7GB)](http://openenergymonitor.org/files/emonSD-29Mar16.img.zip) | [Forum Discussion](https://openenergymonitor.org/emon/node/12437
+[Forum Discussion](https://openenergymonitor.org/emon/node/12437
 
 ```
 MD5 Checksum (zip): 15e5fef75dd9729c13ef9f9de1a290b2
@@ -152,11 +152,11 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-### emonSD-17Jun15
+### emonSD-17Jun15 - STABLE (but outdated) 
 
-[Forum Thread](https://openenergymonitor.org/emon/node/10729)
+[Download](http://files.openenergymonitor.org/emonSD-17Jun2015.img.zip) | [Forum Thread](https://openenergymonitor.org/emon/node/10729)
 
-*   Shipped on all emonPi's Jun15-March16
+*   **Shipped on all emonPi's Jun15-March16**
 *   Emoncms V8 
 *   2015-05-05 version of Raspbian 
 *   Mosquitto MQTT with no authentication (port closed) **​**
