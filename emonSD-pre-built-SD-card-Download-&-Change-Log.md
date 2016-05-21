@@ -50,6 +50,7 @@ MD5 Checksum (.img): 08557bda1c12daa76ab94bef0c04f3fd
 *   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
 *   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
 *   MYSQL `username: emoncms, password:emonpiemoncmsmysql2016` port 3306 (not open externally) 
+* [GSM 3G USB modem support](https://guide.openenergymonitor.org/setup/connect/#5-connect-via-3g-gsm-optional) 
 
 New Changes 
 [forum discussion](https://openenergymonitor.org/emon/node/12566)
