@@ -32,6 +32,16 @@ or
 
 ***
 
+### emonSD-Sep16- DEV
+
+* Update to Java 8 - fix my.openhab connection issue [forum thread](https://community.openenergymonitor.org/t/openhab-problems-connecting-through-myopenhab-with-java-8/1232)
+* Fix mosquitto hanging after V1.4.10 update 
+* Remove personal github credentials 
+* Latest RaspberryPi dist, packages & firmware update
+* Latest Emoncms (currently V9.7.3)
+ * New graph module
+ * Lots of dashboard fixes and improvements
+
 ### emonSD-03May16- RELEASE
 
 [Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)
