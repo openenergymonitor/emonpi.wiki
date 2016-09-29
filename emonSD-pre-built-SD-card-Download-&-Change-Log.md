@@ -17,16 +17,19 @@ Requires SSH access or put the SD card into another computer. Look for a file ca
 **​All images have: **
 
 *   Read-only root file -system
-*   4GB min SD card size (shop bought emonSD cards are expanded to 8GB)
+*   4GB min SD card size, 8GB  recommended *(shop bought emonSD cards are expanded to 8GB)*
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
 ***
 
-### [Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
+### [a.) Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
 
 or
 
-### Download & flash to SD card (see [Raspberry Pi guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md))
+### b.) Download image & flash to SD card:
+* [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+* Expand data partition to fill SD card if 8GB or greater card is used: 
+ * [Connect via SSH](https://https://guide.openenergymonitor.org/technical/credentials/#ssh) an run `$ sudo emonSDexapnd`
 
 ### [User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
