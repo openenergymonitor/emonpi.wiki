@@ -191,7 +191,9 @@ Changes in progress for the next image:
 * Latest Emoncms (currently V9.7.3)
  * New graph module
  * Lots of dashboard fixes and improvements
+* Remove personal github credentials 
 
 **To do**
-* Remove personal github credentials 
-* [PlatformIO](https://platformio.org) installed for on-device firmware compiling & updating. [See blog post](https://blog.openenergymonitor.org/2016/06/platformio/)
+* [PlatformIO](https://platformio.org) installed for on-device firmware compiling & updating. [See blog post](https://blog.openenergymonitor.org/2016/06/platformio/). 
+ * Investigate minimal install https://community.platformio.org/t/minimal-platformio-cli-install/833/2
+* Install Home Assistant: https://github.com/openenergymonitor/oem_home-assistant
