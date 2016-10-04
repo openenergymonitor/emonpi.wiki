@@ -28,6 +28,7 @@ or
 
 ### b.) Download image & flash to SD card:
 * [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+* [Flash using Etcher](https://www.etcher.io/): a powerful OS image flasher built with web technologies to ensure flashing an SDCard or USB drive is pleasant and safe experience. It protects you from accidentally writing to your hard-drives, ensures every byte of data was written correctly and much more. 
 * Expand data partition to fill SD card if 8GB or greater card is used: 
  * [Connect via SSH](https://https://guide.openenergymonitor.org/technical/credentials/#ssh) an run `$ sudo emonSDexapnd`
 
