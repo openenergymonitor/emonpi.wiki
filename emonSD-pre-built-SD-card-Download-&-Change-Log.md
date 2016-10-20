@@ -200,5 +200,5 @@ Changes in progress for the next image:
  * Investigate minimal install https://community.platformio.org/t/minimal-platformio-cli-install/833/2
 * Install Home Assistant: https://github.com/openenergymonitor/oem_home-assistant
 * Move to 8GB image, Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
-* (Disable OpenHAB Jetty server request logs)[https://github.com/openenergymonitor/oem_openHab/blob/master/Readme.md#disable-request-log]
+* [Disable OpenHAB Jetty server request logs](https://github.com/openenergymonitor/oem_openHab/blob/master/Readme.md#disable-request-log)
 
