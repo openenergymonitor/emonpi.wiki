@@ -202,6 +202,7 @@ Changes in progress for the next image:
 * Move to 8GB image, Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
 * [Disable OpenHAB Jetty server request logs](https://github.com/openenergymonitor/oem_openHab/blob/master/Readme.md#disable-request-log)
 * `$ apt-get clean all` [free up unused packages, approx 700Mb](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/9?u=glyn.hudson)
+* [clone SD using](https://github.com/billw2/rpi-clone/)
 * [Add bash prompt RW indicator]( /etc/bash.bashrc), add to ` /etc/bash.bashrc` :
 
 ```
