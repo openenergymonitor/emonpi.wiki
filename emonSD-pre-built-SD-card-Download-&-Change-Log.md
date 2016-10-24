@@ -202,4 +202,21 @@ Changes in progress for the next image:
 * Move to 8GB image, Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
 * [Disable OpenHAB Jetty server request logs](https://github.com/openenergymonitor/oem_openHab/blob/master/Readme.md#disable-request-log)
 * `$ apt-get clean all` [free up unused packages, approx 700Mb](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/9?u=glyn.hudson)
+* [Add bash prompt RW indicator]( /etc/bash.bashrc), add to ` /etc/bash.bashrc` :
+
+```
+set_bash_prompt(){
+    fs_mode=$(mount | sed -n -e "s/^\/dev\/mmcblk0p2 on \/ .*(\(r[w|o]\).*/\1/p")
+
+    if [ $(id -u) -eq 0 ];
+      then
+        PS1='\[\033[01;31m\]\u@\h${fs_mode:+($fs_mode)}\[\033[00m\]:\[\033[01;34m\]\W\[\033[00m\]\$ '
+      else
+        PS1='\[\033[01;32m\]\u@\h${fs_mode:+($fs_mode)}\[\033[00m\]:\[\033[01;34m\]\W\[\033[00m\]\$ '
+    fi
+}
+
+# setup fancy prompt
+PROMPT_COMMAND=set_bash_prompt
+```
 
