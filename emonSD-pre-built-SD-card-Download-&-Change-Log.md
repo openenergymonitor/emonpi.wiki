@@ -203,6 +203,7 @@ Changes in progress for the next image:
 * `$ apt-get clean all` [free up unused packages, approx 700Mb](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/9?u=glyn.hudson)
 * [clone SD using](https://github.com/billw2/rpi-clone/)
 * Update Linux kernal to at least 4.4.26-v7+ and get latest security & raspi firmware fixes (e.g. Dirty Cow) (run dist-upgrade etc.) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
+* Install [emonUpload](https://github.com/openenergymonitor/emonupload) to enable easier user emonTx, emonTH firmware updates
 * [Add bash prompt RW indicator]( /etc/bash.bashrc), add to ` /etc/bash.bashrc` :
 
 ```
