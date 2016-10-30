@@ -10,9 +10,9 @@ Changes in progress for the next image:
 * Remove personal github credentials 
 * `$ apt-get clean all` [free up unused packages, approx 700Mb]
 * Update Linux kernal to at least 4.4.26-v7+ and get latest security & raspi firmware fixes (e.g. Dirty Cow) (dist-upgrade) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
+* Add weather underground nodeRED node + flow example
 
 **To do**
-* Add weather underground nodeRED node + flow example
 * Update to Java 8 - fix my.openhab connection issue [forum thread](https://community.openenergymonitor.org/t/openhab-problems-connecting-through-myopenhab-with-java-8/1232)
 * [PlatformIO](https://platformio.org) installed for on-device firmware compiling & updating. [See blog post](https://blog.openenergymonitor.org/2016/06/platformio/). 
  * Investigate minimal install https://community.platformio.org/t/minimal-platformio-cli-install/833/2
