@@ -1,17 +1,18 @@
 Changes in progress for the next image:
 
-### emonSD-Sep16- DEV
+### emonSD DEV
 
 **Done**
-* Update to Java 8 - fix my.openhab connection issue [forum thread](https://community.openenergymonitor.org/t/openhab-problems-connecting-through-myopenhab-with-java-8/1232)
 * Fix Mosquitto MQTT server hanging after V1.4.10 update 
 * Latest Emoncms (currently V9.7.7)
  * New graph module
  * Lots of dashboard fixes and improvements
 * Remove personal github credentials 
-* Add weather underground nodeRED node + flow example
+
 
 **To do**
+* Add weather underground nodeRED node + flow example
+* Update to Java 8 - fix my.openhab connection issue [forum thread](https://community.openenergymonitor.org/t/openhab-problems-connecting-through-myopenhab-with-java-8/1232)
 * [PlatformIO](https://platformio.org) installed for on-device firmware compiling & updating. [See blog post](https://blog.openenergymonitor.org/2016/06/platformio/). 
  * Investigate minimal install https://community.platformio.org/t/minimal-platformio-cli-install/833/2
 * ~~Install Home Assistant: https://github.com/openenergymonitor/oem_home-assistan~~
