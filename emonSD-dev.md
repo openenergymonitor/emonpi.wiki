@@ -9,7 +9,7 @@ Changes in progress for the next image:
  * Lots of dashboard fixes and improvements
 * Remove personal github credentials 
 * `$ apt-get clean all` [free up unused packages, approx 700Mb]
-* Update Linux kernal to at least 4.4.26-v7+ and get latest security & raspi firmware fixes (e.g. Dirty Cow) (run dist-upgrade etc.) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
+* Update Linux kernal to at least 4.4.26-v7+ and get latest security & raspi firmware fixes (e.g. Dirty Cow) (dist-upgrade) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
 
 **To do**
 * Add weather underground nodeRED node + flow example
