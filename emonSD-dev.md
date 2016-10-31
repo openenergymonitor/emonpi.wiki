@@ -36,4 +36,5 @@ Changes in progress for the next image:
 * [clone SD using](https://github.com/billw2/rpi-clone/)
 * Install [emonUpload](https://github.com/openenergymonitor/emonupload) to enable easier user emonTx, emonTH firmware updates
   * fix git clone
+* Andy Updated `motd' 
 
