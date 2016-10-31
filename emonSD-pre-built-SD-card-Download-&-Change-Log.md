@@ -90,7 +90,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:1880* `user,pass:emonpi,emonpi2016`
 *   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
 *   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
-*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 *   [Emoncms Wifi module](http://github.com/emoncms/wifi) - bug fixes: support for open-networks + SSID with spaces 
 *   [Support for HiLink GSM 3G USB dongle](http://github.com/openenergymonitor/huawei-hilink-status)
 *   [Beta Support for enabling wifiAP](https://github.com/openenergymonitor/emonpi/blob/master/wifiAP/wifiAP.md) `sudo wifiAP start | stop`
@@ -114,10 +114,10 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   NodeRED 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
-*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 *   Includes service-runner method for executing backup imports, exports and update process​
-* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 ***
 
@@ -130,7 +130,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   NodeRED 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
-* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 ***
 
@@ -143,7 +143,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   NodeRED 
 *   OpenHab
 *   ​Mosquitto MQTT with authentication (port open) 
-* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
+* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 ***
 
