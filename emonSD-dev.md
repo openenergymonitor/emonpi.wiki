@@ -14,10 +14,13 @@ Changes in progress for the next image:
  * New graph module
  * Lots of dashboard fixes and improvements
 
-**emonPi 
+**emonPi**
 * Remove personal GitHub credentials 
 * Fix Mosquitto MQTT server hanging after V1.4.10 update [forum thread](https://community.openenergymonitor.org/t/mqtt-log-files/1597/6)
 * [Add bash prompt RW indicator](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/12?u=glyn.hudson), add to ` /etc/bash.bashrc` 
+* Install [emonUpload](https://github.com/openenergymonitor/emonupload) to enable easier user emonTx, emonTH firmware updates
+* Updated [motd](https://github.com/openenergymonitor/emonpi/blob/master/motd)
+* [PlatformIO](https://platformio.org) installed for on-device firmware compiling & updating. [See blog post](https://blog.openenergymonitor.org/2016/06/platformio/).
 
 **nodeRED**
 * Add weather underground nodeRED node + [flow example](https://github.com/openenergymonitor/oem_node-red)
@@ -27,14 +30,12 @@ Changes in progress for the next image:
 * [Disable OpenHAB Jetty server request logs](https://github.com/openenergymonitor/oem_openHab/blob/master/Readme.md#disable-request-log)
 
 
-**To do**
-* [PlatformIO](https://platformio.org) installed for on-device firmware compiling & updating. [See blog post](https://blog.openenergymonitor.org/2016/06/platformio/). 
- * Investigate minimal install https://community.platformio.org/t/minimal-platformio-cli-install/833/2
-* ~~Install Home Assistant: https://github.com/openenergymonitor/oem_home-assistan~~ - Decided to wait until HA is more mature
-* ~~Move to 8GB image, Increase root partition & expand data to fill the card [forum thread]~~(https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4). Decided to stick with 4GB for now. 
-(https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/9?u=glyn.hudson)
-* [clone SD using](https://github.com/billw2/rpi-clone/)
-* Install [emonUpload](https://github.com/openenergymonitor/emonupload) to enable easier user emonTx, emonTH firmware updates
-  * fix git clone
-* Andy Updated `motd' 
+**For the future** 
+* ~~[Install Home Assistant](https://github.com/openenergymonitor/oem_home-assistant)~~ - Decided to wait until HA is more mature.
+* ~~Move to 8GB image, Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)~~. Decided to stick with 4GB for now. 
+* [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
+* [OpenHAB 2](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
+
+
+
 
