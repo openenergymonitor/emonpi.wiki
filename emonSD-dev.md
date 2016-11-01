@@ -92,8 +92,14 @@ Modules	Core   date   ereg   libxml   openssl   pcre   zlib   bcmath   bz2   cal
 **For the future builds** 
 * [Install Home Assistant](https://github.com/openenergymonitor/oem_home-assistant)
 * Consider increasing to 8GB default. Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
-* [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
 * [OpenHAB 2](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
+
+***
+
+## Image generation process 
+
+* Trim to correct size without any wasted space: https://evilshit.wordpress.com/2014/02/07/how-to-trim-disk-images-to-partition-size/
+* [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
 
 
 
