@@ -93,7 +93,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 *   [Emoncms Wifi module](http://github.com/emoncms/wifi) - bug fixes: support for open-networks + SSID with spaces 
 *   [Support for HiLink GSM 3G USB dongle](http://github.com/openenergymonitor/huawei-hilink-status)
-*   [Beta Support for enabling wifiAP](https://github.com/openenergymonitor/emonpi/blob/master/wifiAP/wifiAP.md) `sudo wifiAP start | stop`
+*   [Beta Support for enabling wifiAP](https://github.com/openenergymonitor/emonpi/tree/master/wifiAP) `sudo wifiAP start | stop`
 *   emonPi LCD now displays signal strength from GSM HiLink dongle if connected 
 *   emonPi LCD script overhauled, much snappier page changing, bootup hang issue fixed 
 *   emonPi LCD now logs to /var/log/emonpilcd/emonpilcd
