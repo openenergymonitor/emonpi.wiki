@@ -1,9 +1,8 @@
 Changes in progress for the next image:
 
-### emonSD DEV
+### emonSD 01Nov16
 
-**Done**
-
+*Stick with 4GB min SD card (8GB+ recommended). Expand partition with `sudo emonSDexpand`*
 
 **Linux**
 * Update Linux kernal to at least 4.4.26-v7+ and get latest security & raspi firmware fixes (e.g. Dirty Cow) (dist-upgrade) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
@@ -29,10 +28,11 @@ Changes in progress for the next image:
 * Update to Java 8 - fix my.openhab connection issue [forum thread](https://community.openenergymonitor.org/t/openhab-problems-connecting-through-myopenhab-with-java-8/1232)
 * [Disable OpenHAB Jetty server request logs](https://github.com/openenergymonitor/oem_openHab/blob/master/Readme.md#disable-request-log)
 
+***
 
-**For the future** 
-* ~~[Install Home Assistant](https://github.com/openenergymonitor/oem_home-assistant)~~ - Decided to wait until HA is more mature.
-* ~~Move to 8GB image, Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)~~. Decided to stick with 4GB for now. 
+**For the future builds** 
+* [Install Home Assistant](https://github.com/openenergymonitor/oem_home-assistant)
+* Consider increasing to 8GB default. Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
 * [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
 * [OpenHAB 2](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
 
