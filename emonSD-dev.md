@@ -1,6 +1,6 @@
 Changes in progress for the next image:
 
-### emonSD 01Nov16
+### emonSD 04Nov16
 
 *Stick with 4GB min SD card (8GB+ recommended). Expand partition with `sudo emonSDexpand`*
 
