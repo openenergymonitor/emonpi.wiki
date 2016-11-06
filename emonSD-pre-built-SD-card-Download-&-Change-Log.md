@@ -70,6 +70,14 @@ New Changes
 * Trim SD card (allow 60mB of unallocated partition) to fit on all (or majority) of 4GB SD cards, shop pre-built SD cards included with emonPi / emonBase will be 8GB with ~/data partition expanded accordingly. 
 * Generate new SSH keys
 
+By default emonSD has a number of services running, if you don't want to use these they can be disabled with:
+
+```
+pi@emonpi:~ $ sudo systemctl disable openhab.service  
+pi@emonpi:~ $ sudo systemctl disable nodered.service  
+pi@emonpi:~ $ sudo systemctl disable emonPiLCD.service  
+pi@emonpi:~ $ sudo systemctl disable apache2.service  
+```
 
 ***
 
