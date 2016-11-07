@@ -45,8 +45,9 @@ or
 (.zip) MD5: e26c0ad7a9eb69d25a9e759856649c02 
 ```
 
-*Stick with 4GB min SD card (8GB+ recommended). Expand partition with `sudo emonSDexpand`*
+** File System**
 
+*Stick with 4GB min SD card (8GB+ recommended). Expand partition with `sudo emonSDexpand`*
 ```
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       3.4G  2.1G  1.2G  64% /
