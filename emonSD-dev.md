@@ -1,4 +1,10 @@
 
+## For the future builds
+
+* [Install Home Assistant](https://github.com/openenergymonitor/oem_home-assistant)
+* Consider increasing to 8GB default. Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
+* [OpenHAB 2](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
+
 
 ***
 
