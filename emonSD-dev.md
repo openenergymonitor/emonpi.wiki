@@ -1,12 +1,12 @@
 Changes in progress for the next image:
 
-### emonSD 04Nov16
+### emonSD 07Nov16
 
-**emonSD-04Nov16.img.zip**
+**emonSD-07Nov16.img.zip**
 
 ```
 (.img) MD5: 5285fb510fb2c1ae802fd00431c97104
-(.zip) MD5: 6d3fcacef3fc0dc3cf673cf70d26321a 
+(.zip) MD5: 0abe03fee9783b4bab359aa39419ce08 
 ```
 
 *Stick with 4GB min SD card (8GB+ recommended). Expand partition with `sudo emonSDexpand`*
