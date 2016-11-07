@@ -1,8 +1,8 @@
 Changes in progress for the next image:
 
-### emonSD 07Nov16
+### emonSD-07Nov16 BETA
 
-**emonSD-07Nov16.img.zip**
+[Download (1.5GB)]http://files.openenergymonitor.org/emonSD-07Nov16.img.zip)
 
 ```
 (.img) MD5: 0abe03fee9783b4bab359aa39419ce08
