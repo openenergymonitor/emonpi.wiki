@@ -139,6 +139,13 @@ The information you need is the unit size (512 bytes) and the largest end block 
 
 * [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
 
+***
 
+# New Image Checklist
+
+- First bootupdate (~/data/emonpiupdatel.log) should not exist until first boot
+- Log rotate 
+- Check logfiles
+- Check services 
 
 
