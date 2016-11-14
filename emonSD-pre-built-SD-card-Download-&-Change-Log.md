@@ -40,6 +40,8 @@ or
 
 [Download (825MB)](http://files.openenergymonitor.org/emonSD-07Nov16.zip)
 
+[Forum Discussion](https://community.openenergymonitor.org/t/emonsd-07nov16-beta/2137?u=glyn.hudson)
+
 ```
 (.img) MD5: cf8537e90ffd98ffb5838fbe3c878d4d
 (.zip) MD5: 3961e96cf2e1ab46d750d0a0cae72a2e 
