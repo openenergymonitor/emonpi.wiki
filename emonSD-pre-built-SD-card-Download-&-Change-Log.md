@@ -41,8 +41,8 @@ BETA
 [Download (1.5GB)](http://files.openenergymonitor.org/emonSD-07Nov16.img.zip)
 
 ```
-(.img) MD5: 0abe03fee9783b4bab359aa39419ce08
-(.zip) MD5: e26c0ad7a9eb69d25a9e759856649c02 
+(.img) MD5: cf8537e90ffd98ffb5838fbe3c878d4d
+(.zip) MD5: 3961e96cf2e1ab46d750d0a0cae72a2e 
 ```
 
 ** File System**
