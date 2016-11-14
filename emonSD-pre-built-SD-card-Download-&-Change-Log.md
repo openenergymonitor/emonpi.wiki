@@ -2,15 +2,13 @@ The emonSD is a pre-built SD card for Raspberry Pi running as an emonPi / emonBa
 
 ### Identify Image Version
 
-Image build versions can be identified in two ways: 
+Image build versions can be identified in three ways: 
 
-#### 1. emonPi LCD
+**1. emonPi LCD** - View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
 
-View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
+**2. Emoncms admin interface** - New in [Emoncms 9.7.7 | 2016.10.29](https://github.com/emoncms/emoncms/releases/tag/9.7.7) view the emonSD versiom in the local Emoncms admin interface.
 
-#### 2. /boot partition 
-
-Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
+**3. Look for file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
 
 `$ sudo ls /boot | grep emonSD`
 
@@ -28,9 +26,9 @@ or
 
 ### b.) Download image & flash to SD card:
 * [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
-* [Flash using Etcher](https://www.etcher.io/): a powerful OS image flasher built with web technologies to ensure flashing an SDCard or USB drive is pleasant and safe experience. It protects you from accidentally writing to your hard-drives, ensures every byte of data was written correctly and much more. 
+* Alternate option: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
 * Expand data partition to fill SD card if 8GB or greater card is used: 
- * [Connect via SSH](https://https://guide.openenergymonitor.org/technical/credentials/#ssh) an run `$ sudo emonSDexapnd`
+ * [Connect via SSH](https://https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexapnd` and then follow prompts. 
 
 ### [User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
