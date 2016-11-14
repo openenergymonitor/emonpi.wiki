@@ -36,9 +36,9 @@ or
 
 ### emonSD-07Nov16
 
-BETA
+**BETA***
 
-[Download (1.5GB)](http://files.openenergymonitor.org/emonSD-07Nov16.img.zip)
+[Download (825MB)](http://files.openenergymonitor.org/emonSD-07Nov16.img.zip)
 
 ```
 (.img) MD5: cf8537e90ffd98ffb5838fbe3c878d4d
