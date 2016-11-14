@@ -38,7 +38,7 @@ or
 
 **BETA***
 
-[Download (825MB)](http://files.openenergymonitor.org/emonSD-07Nov16.zip)
+[Download (824MB)](http://files.openenergymonitor.org/emonSD-07Nov16.zip)
 
 [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-07nov16-beta/2137?u=glyn.hudson)
 
