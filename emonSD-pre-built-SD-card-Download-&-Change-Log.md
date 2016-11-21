@@ -36,7 +36,7 @@ or
 
 ### emonSD-07Nov16
 
-**BETA***
+**RELEASE***
 
 [Download (824MB)](http://files.openenergymonitor.org/emonSD-07Nov16.zip)
 
