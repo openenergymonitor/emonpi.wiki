@@ -115,7 +115,7 @@ Uptime	0 days
 MQTT	Version	1.4.10
 Host	localhost:1883 (127.0.0.1)
 Pi	CPU Temp	41.86°CShutdownReboot
-Release	emonSD-01Nov16
+Release	emonSD-07Nov16
 Memory	RAM	
 Used 25.23%
 Total: 973.11 MB Used: 245.53 MB Free: 727.58 MB
