@@ -12,7 +12,7 @@ Image build versions can be identified in three ways:
 
 `$ sudo ls /boot | grep emonSD`
 
-**​All images have: **
+**​All images have:**
 
 *   Read-only root file -system
 *   4GB min SD card size, 8GB  recommended *(shop bought emonSD cards are expanded to 8GB)*
@@ -47,9 +47,9 @@ or
 (.zip) MD5: 3961e96cf2e1ab46d750d0a0cae72a2e 
 ```
 
-** File System**
+**File System**
 
-*Stick with 4GB min SD card (8GB+ recommended). Expand partition with `sudo emonSDexpand`*
+*4GB min SD card (8GB+ recommended). If SD card is larger than 4GB > Expand `data` partition with `sudo emonSDexpand`*
 ```
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       3.4G  2.1G  1.2G  64% /
