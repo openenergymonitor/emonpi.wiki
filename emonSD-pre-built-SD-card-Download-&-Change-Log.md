@@ -28,7 +28,7 @@ or
 * [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 * Alternate option: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
 * Expand data partition to fill SD card if 8GB or greater card is used: 
- * [Connect via SSH](https://https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexapnd` and then follow prompts. 
+ * [Connect via SSH](https://https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexpand` and then follow prompts. 
 
 ### [User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
