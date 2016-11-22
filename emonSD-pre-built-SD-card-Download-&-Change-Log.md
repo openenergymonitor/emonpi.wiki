@@ -14,7 +14,7 @@ Image build versions can be identified in three ways:
 
 **​All images have:**
 
-*   Read-only root file -system
+*   Read-only root file system
 *   4GB min SD card size, 8GB  recommended *(shop bought emonSD cards are expanded to 8GB)*
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
