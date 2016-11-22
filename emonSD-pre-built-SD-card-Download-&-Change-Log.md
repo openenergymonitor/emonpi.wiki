@@ -1,8 +1,8 @@
-The emonSD is a pre-built SD card for Raspberry Pi running as an emonPi / emonBase. 
+EmonSD is a pre-built SD card for Raspberry Pi running as an emonPi / emonBase. 
 
 ### Identify Image Version
 
-Image build versions can be identified in three ways: 
+The Image version can be identified in three ways: 
 
 **1. emonPi LCD** - View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
 
@@ -50,7 +50,7 @@ or
 
 **File System**
 
-*4GB min SD card (8GB+ recommended). If SD card is larger than 4GB > Expand `data` partition with `sudo emonSDexpand`*
+*4GB min SD card (8GB+ recommended). If SD card is larger than 4GB, expand `data` partition with `sudo emonSDexpand`*
 ```
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/root       3.4G  2.1G  1.2G  64% /
@@ -69,7 +69,7 @@ tmpfs            30M   52K   30M   1% /tmp
 ```
 
 **Linux**
-* Update Linux kernal to at least 4.4.26-v7+ and get latest security & raspi firmware fixes (e.g. Dirty Cow) (dist-upgrade) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
+* Update Linux kernal to at least 4.4.26-v7+ to get latest security & raspi firmware fixes (e.g. Dirty Cow) (dist-upgrade) [forum topic](https://community.openenergymonitor.org/t/dirty-cow-vulnerability/2010/2)
 * `$ apt-get clean all` (free up unused packages, approx 700Mb)
 
 **Emoncms**
@@ -134,7 +134,7 @@ PHP	Version	5.6.27-0+deb8u1 (Zend Version 2.6.0)
 Modules	Core   date   ereg   libxml   openssl   pcre   zlib   bcmath   bz2   calendar   ctype   dba   dom   hash   fileinfo   filter   ftp   gettext   SPL   iconv   mbstring   session   posix   Reflection   standard   shmop   SimpleXML   soap   sockets   Phar   exif   sysvmsg   sysvsem   sysvshm   tokenizer   wddx   xml   xmlreader   xmlwriter   zip   apache2handler   PDO   curl   dio   json   mcrypt   mosquitto   mysql   mysqli   pdo_mysql   readline   redis   mhash   Zend OPcache  
 ```
 
-By default emonSD has a number of services running, if you don't want to use these they can be disabled with:
+By default emonSD has a number of services running, if you don't want to use these, they can be disabled with:
 
 ```
 pi@emonpi:~ $ sudo systemctl disable openhab.service  
