@@ -134,7 +134,7 @@ PHP	Version	5.6.27-0+deb8u1 (Zend Version 2.6.0)
 Modules	Core   date   ereg   libxml   openssl   pcre   zlib   bcmath   bz2   calendar   ctype   dba   dom   hash   fileinfo   filter   ftp   gettext   SPL   iconv   mbstring   session   posix   Reflection   standard   shmop   SimpleXML   soap   sockets   Phar   exif   sysvmsg   sysvsem   sysvshm   tokenizer   wddx   xml   xmlreader   xmlwriter   zip   apache2handler   PDO   curl   dio   json   mcrypt   mosquitto   mysql   mysqli   pdo_mysql   readline   redis   mhash   Zend OPcache  
 ```
 
-By default emonSD has a number of services running, if you don't want to use these, they can be disabled with:
+By default emonSD has a number of services running. If you don't want to use them, they can be disabled with:
 
 ```
 pi@emonpi:~ $ sudo systemctl disable openhab.service  
