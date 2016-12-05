@@ -193,7 +193,7 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 
 ### March 29th - RC2
 
-[Forum Discussion](https://openenergymonitor.org/emon/node/12437
+[Forum Discussion](https://openenergymonitor.org/emon/node/12437)
 
 ```
 MD5 Checksum (zip): 15e5fef75dd9729c13ef9f9de1a290b2
