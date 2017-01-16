@@ -6,7 +6,7 @@ The Image version can be identified in three ways:
 
 **1. emonPi LCD** - View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
 
-**2. Emoncms admin interface** - New in [Emoncms 9.7.7 | 2016.10.29](https://github.com/emoncms/emoncms/releases/tag/9.7.7) view the emonSD versiom in the local Emoncms admin interface.
+**2. Emoncms admin interface** - view the emonSD version in the local Emoncms admin interface.
 
 **3. Look for file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
 
