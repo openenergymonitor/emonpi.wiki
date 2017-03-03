@@ -8,6 +8,8 @@
 This will allow us to not disable the BT function. 
 * [Raspberry Pi watchdog](http://www.switchdoc.com/2014/11/reliable-projects-using-internal-watchdog-timer-raspberry-pi/)
 * [php-redis 3.11 update, remove mutiple versions](https://community.openenergymonitor.org/t/php-redis-version/3124/11)
+* Install `npm install node-red-contrib-emonpixel`
+* emonPixel flow 
  
 ```
 Switch Pi3 Bluetooth function to use the mini-UART (ttyS0) and restore UART0/ttyAMA0 over GPIOs 14 & 15. Note that this may reduce the maximum usable baudrate.
