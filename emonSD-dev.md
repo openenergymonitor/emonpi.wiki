@@ -15,7 +15,7 @@ This will allow us to not disable the BT function.
  
 ```
 Switch Pi3 Bluetooth function to use the mini-UART (ttyS0) and restore UART0/ttyAMA0 over GPIOs 14 & 15. Note that this may reduce the maximum usable baudrate.
-``
+```
 
 Currently testing this on my home Pi 22/12/16
 
