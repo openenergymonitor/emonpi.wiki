@@ -10,7 +10,7 @@ This will allow us to not disable the BT function.
 * [php-redis 3.11 update, remove mutiple versions](https://community.openenergymonitor.org/t/php-redis-version/3124/11)
 * Install `npm install node-red-contrib-emonpixel`
 * emonPixel flow 
-* [NTP time update](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2)
+* [NTP time update](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2). [DONE](https://github.com/openenergymonitor/emonpi/commit/0081b6d4724cb2a1445adc22eef777fd1aa3797c)
 * [Random seed](https://community.openenergymonitor.org/t/random-seed/3637)
  
 ```
