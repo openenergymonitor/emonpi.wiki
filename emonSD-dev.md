@@ -11,7 +11,7 @@ This will allow us to not disable the BT function.
 * Install `npm install node-red-contrib-emonpixel`
 * emonPixel flow 
 * [NTP time update](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2). [DONE](https://github.com/openenergymonitor/emonpi/commit/0081b6d4724cb2a1445adc22eef777fd1aa3797c)
-* [Random seed](https://community.openenergymonitor.org/t/random-seed/3637)
+* [Random seed](https://community.openenergymonitor.org/t/random-seed/3637) and [this](https://community.openenergymonitor.org/t/random-seed/3637/9?u=glyn.hudson)
  
 ```
 Switch Pi3 Bluetooth function to use the mini-UART (ttyS0) and restore UART0/ttyAMA0 over GPIOs 14 & 15. Note that this may reduce the maximum usable baudrate.
