@@ -191,7 +191,7 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 
 ***
 
-### March 29th - RC2
+### 29March16- RC2
 
 [Forum Discussion](https://openenergymonitor.org/emon/node/12437)
 
@@ -278,7 +278,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 ***
 
-### emonSD-17Jun15 - STABLE (but outdated) 
+### emonSD-17Jun15 - STABLE (old) 
 
 [Download](http://files.openenergymonitor.org/emonSD-17Jun2015.img.zip) | [Forum Thread](https://openenergymonitor.org/emon/node/10729)
 
