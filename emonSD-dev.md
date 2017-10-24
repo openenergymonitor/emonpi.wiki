@@ -1,23 +1,21 @@
 
 ## For the future builds
 
-* [Install Home Assistant](https://github.com/openenergymonitor/oem_home-assistant)
+* [Consider Home Assistant?](https://github.com/openenergymonitor/oem_home-assistant)
 * Consider increasing to 8GB default. Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
-* [OpenHAB 2](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
-* Consider using `dtoverlay=pi3-miniuart-bt` instead of `dtoverlay=pi3-disable-bt` in `/boot/config.txt`
-This will allow us to not disable the BT function. 
+* [Consider OpenHAB 2?](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
 * [Raspberry Pi watchdog](http://www.switchdoc.com/2014/11/reliable-projects-using-internal-watchdog-timer-raspberry-pi/)
-* [php-redis 3.11 update, remove mutiple versions](https://community.openenergymonitor.org/t/php-redis-version/3124/11)
-* Install `npm install node-red-contrib-emonpixel`
-* emonPixel flow 
+* [php-redis 3.11 update?](https://community.openenergymonitor.org/t/php-redis-version/3124/11) - WAIT until ARM issue with redis is fixed [github issue](https://github.com/emoncms/emoncms/issues/660) | [phpredis issue](https://github.com/phpredis/phpredis/issues/1156)
+
+
+
+## DONE
+
+* Consider using `dtoverlay=pi3-miniuart-bt` instead of `dtoverlay=pi3-disable-bt` in `/boot/config.txt`
+This will allow us to not disable the BT function. - DONE
 * [NTP time update](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2). [DONE](https://github.com/openenergymonitor/emonpi/commit/0081b6d4724cb2a1445adc22eef777fd1aa3797c)
 * [Random seed](https://community.openenergymonitor.org/t/random-seed/3637) and [this](https://community.openenergymonitor.org/t/random-seed/3637/9?u=glyn.hudson)
- 
-```
-Switch Pi3 Bluetooth function to use the mini-UART (ttyS0) and restore UART0/ttyAMA0 over GPIOs 14 & 15. Note that this may reduce the maximum usable baudrate.
-```
-
-Currently testing this on my home Pi 22/12/16
+* Install `npm install node-red-contrib-emonpixel` -DONE
 
 
 ***
