@@ -9,7 +9,7 @@
 
 
 
-## DONE
+### DONE : emonSD Oct 2017
 
 * Consider using `dtoverlay=pi3-miniuart-bt` instead of `dtoverlay=pi3-disable-bt` in `/boot/config.txt`
 This will allow us to not disable the BT function. - DONE
