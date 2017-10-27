@@ -12,9 +12,9 @@ The Image version can be identified in three ways:
 
 `$ sudo ls /boot | grep emonSD`
 
-**​All images have:**
+**​All emonSD images have:**
 
-*   Read-only root file system
+*   **Read-only root file system**
 *   4GB min SD card size, 8GB  recommended *(shop bought emonSD cards are expanded to 8GB)*
 *   Latest images have been built using [emonPi SD card build guide](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md)
 
@@ -31,6 +31,46 @@ or
  * [Connect via SSH](https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexpand` and then follow prompts. 
 
 ### [User Guide Setup Instructions](http://guide.openenergymonitor.org)
+
+***
+
+### emonSD-26Oct17
+
+New changes compared with previous release, [SD-card-build.md](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md) has been updated:
+
+- Based on Debian Raspbian Jessie minimal, updated to latest packages, kernel and firmware. Includes patch for [KRACK WPA vulnerability](https://www.krackattacks.com/):
+
+```
+$ uname -a
+Linux emonpi 4.9.35-v7+ #1014 SMP Fri Jun 30 14:47:43 BST 2017 armv7l GNU/Linux
+$ sudo /opt/vc/bin/vcgencmd version
+Jul  3 2017 14:17:30 
+Copyright (c) 2012 Broadcom
+version 4139c62f14cafdb7d918a3eaa0dbd68cf434e0d8 (tainted) (release)
+```
+- Automatic NTP time update: see [forum thread](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2) and [required changes](https://github.com/openenergymonitor/emonpi/commit/0081b6d4724cb2a1445adc22eef777fd1aa3797c)
+- Fix random seed: improved HTTPS / SSH security. See [forum thread](https://community.openenergymonitor.org/t/random-seed/3637) 
+
+**File System**
+
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       3.4G  2.0G  1.2G  63% /
+devtmpfs        481M     0  481M   0% /dev
+tmpfs           486M     0  486M   0% /dev/shm
+tmpfs           486M  6.6M  479M   2% /run
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           486M     0  486M   0% /sys/fs/cgroup
+tmpfs            40M  6.1M   34M  16% /var/lib/openhab
+tmpfs           1.0M  4.0K 1020K   1% /var/lib/dhcpcd5
+/dev/mmcblk0p1   60M   22M   39M  37% /boot
+tmpfs           1.0M     0  1.0M   0% /var/lib/dhcp
+tmpfs            50M  480K   50M   1% /var/log
+tmpfs            30M  152K   30M   1% /tmp
+/dev/mmcblk0p3  3.5G   39M  3.3G   2% /home/pi/data
+```
+
 
 ***
 
