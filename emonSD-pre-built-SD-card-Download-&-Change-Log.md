@@ -51,11 +51,12 @@ $ uname -a
 Linux emonpi 4.9.35-v7+ #1014 SMP Fri Jun 30 14:47:43 BST 2017 armv7l GNU/Linux
 $ sudo /opt/vc/bin/vcgencmd version
 Jul  3 2017 14:17:30 
-Copyright (c) 2012 Broadcom
 version 4139c62f14cafdb7d918a3eaa0dbd68cf434e0d8 (tainted) (release)
 ```
-- Automatic NTP time update: see [forum thread](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2) and [required changes](https://github.com/openenergymonitor/emonpi/commit/0081b6d4724cb2a1445adc22eef777fd1aa3797c)
-- Fix random seed: improved HTTPS / SSH security. See [forum thread](https://community.openenergymonitor.org/t/random-seed/3637) 
+- Automatic NTP time update: see [forum thread](https://community.openenergymonitor.org/t/emontx-communication-with-rpi/3659/2) and [changes](https://github.com/openenergymonitor/emonpi/commit/0081b6d4724cb2a1445adc22eef777fd1aa3797c).
+- Fix random seed: improved HTTPS / SSH security. See [forum thread](https://community.openenergymonitor.org/t/random-seed/3637).
+- Use `dtoverlay=pi3-miniuart-bt` instead of `dtoverlay=pi3-disable-bt` in `/boot/config.txt`
+This re-maps RasPi3 bluetooth to software serial`/dev/ttyS0` instead of disabling it. 
 
 **File System**
 
