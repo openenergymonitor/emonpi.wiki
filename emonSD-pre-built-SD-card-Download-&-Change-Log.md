@@ -32,6 +32,8 @@ or
 
 ### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
+**Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware (if connected), it's very important this this process is not interupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 5min before switched or rebooting. See `~/data/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
+
 ***
 
 ### emonSD-26Oct17
