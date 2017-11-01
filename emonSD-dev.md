@@ -52,6 +52,7 @@ myimage.img5          188416     3667967     1739776   83  Linux
 The information you need is the unit size (512 bytes) and the largest end block number (3667967). Since block counting starts at 0, you need to add 1 to the number of blocks. Now you can use truncate to trim the image to the size of the actually used space.
 ```
 
+
 `$ truncate --size=$[(3667967+1)*512] myimage.img`
 
 * [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
@@ -64,5 +65,12 @@ The information you need is the unit size (512 bytes) and the largest end block 
 - Log rotate 
 - Check logfiles
 - Check services 
+
+## Update Scripts Allow list 
+
+Add emonSD-XXX name to 'allowed list' in the following scripts:
+
+- `service-runner-update.sh`
+- `emoncmsupdate.sh`
 
 
