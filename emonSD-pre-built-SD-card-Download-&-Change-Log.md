@@ -25,14 +25,21 @@ The Image version can be identified in three ways:
 or
 
 ### b.) Download image & flash to SD card:
-* [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
-* Alternate option: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
-* Expand data partition to fill SD card if 8GB or greater card is used: 
+
+* Recommended method: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
+* Alternative methods: [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+
+* Connect Ethernet and boot Raspberry Pi 
+
+**Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware , it's very important this this process is not interrupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 10min before switched or rebooting. See `~/data/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
+
+* Expand data partition to fill SD card: 
+ * By default the 'data' partition used to store Emoncms data is 1GB, this can be expanded to fill the remaining space on the SD card. This has already been done on shop bought emonPi / emonBase. To expand the data partition:
  * [Connect via SSH](https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexpand` and then follow prompts. 
 
 ### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
-**Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware (if connected), it's very important this this process is not interupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 5min before switched or rebooting. See `~/data/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
+
 
 ***
 
@@ -41,8 +48,8 @@ or
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
 
 ```
-(.img) MD5: 3b7c2ebc299239a5d9a9d43b25beabe8
-(.zip) MD5: 40ec7c1e8bcdd81d4035ff640b07a788 
+(.img) MD5: 88f8ff9a5f7bc0e9b07012895a5cdd95
+(.zip) MD5: 6726564f379d0127052e8c30a3ffa534 
 ```
 New changes compared with previous release, [SD-card-build.md](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md) has been updated:
 
@@ -79,7 +86,7 @@ tmpfs           1.0M  4.0K 1020K   1% /var/lib/dhcpcd5
 tmpfs           1.0M     0  1.0M   0% /var/lib/dhcp
 tmpfs            50M  480K   50M   1% /var/log
 tmpfs            30M  152K   30M   1% /tmp
-/dev/mmcblk0p3  3.5G   39M  3.3G   2% /home/pi/data
+/dev/mmcblk0p3  3.5G   39M  1000M  2% /home/pi/data
 ```
 **Emoncms Server Information**
 
