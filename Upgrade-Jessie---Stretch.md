@@ -56,6 +56,8 @@ You’ve come this far, might as well get the latest firmware.
 *** 
 Fixing errors:
 
+`sudo systemctl status mariadb.service`
+
 MariaDB failed to start `Can't create test file /home/pi/data/mysql/emonpi.lower-test`
 From: https://stackoverflow.com/questions/38529205/mariadb-cannot-start-after-update-warning-cant-create-test-file-home-mysql
 
@@ -66,4 +68,8 @@ In
 Change 
 
 `ProtectHome=true` to `ProtectHome=false`
+
+Then reload 
+
+`sudo systemctl daemon-reload`
 
