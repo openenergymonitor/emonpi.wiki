@@ -2,6 +2,13 @@ The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch
 
 **Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the latest emonSD image**
 
+Since the emonSD currently has the latest version of mosquitto installed from  http://repo.mosquitto.org/debian and this version has [known issues]( with Stretch. It's best to remove mosquitto and the deb sources prior to the upgrade the install the official Stretch package of Mosquitto after the upgrade.
+
+```
+sudo apt-get purge mosquitto
+sudo rm /etc/apt/sources.list.d/mosquitto-jessie.list 
+```
+
 From: http://baddotrobot.com/blog/2017/10/26/upgrade-raspian-jessie-to-stretch/
 
 ```
