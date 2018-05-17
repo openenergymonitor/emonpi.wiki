@@ -1,3 +1,5 @@
+**WORK IN PROGRESS THIS GUIDE IS NOT COMPLETE -- DO NOT USE**
+
 The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch with the following procedure. 
 
 **Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the [latest emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
