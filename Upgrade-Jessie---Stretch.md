@@ -113,4 +113,12 @@ sudo nano /etc/mosquitto/mosquitto.conf
 allow_anonymous false
 password_file /etc/mosquitto/passwd
 ```
+## Set WiFi country code
+
+RasPi 3B+ requires country code to be set before wifi will activate. Set GB as default with option to change at startup
+
+```
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf 
+country=GB
+```
 
