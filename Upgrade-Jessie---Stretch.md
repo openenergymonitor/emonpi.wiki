@@ -2,7 +2,13 @@ The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch
 
 **Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the [latest emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
 
-Form thread reference: https://community.openenergymonitor.org/t/raspbian-stretch/5096
+Form thread reference (big thanks to Paul Reed): https://community.openenergymonitor.org/t/raspbian-stretch/5096
+
+Stretch uses the Mariadb database instead of MYSQL for two main reasons;
+Firstly, Mariadb 3 is now the default Raspberry Pi database, and replaces MYSQL in the Raspbian source list.
+Secondly, Mariadb is open-source, which fits nicely into the ethos of emoncms.
+
+Other notable changes are that it uses PHP v7.0, and php-redis v3.1.1 and many other updated modules.
 
 ****
 ## Remove Mosquitto
@@ -73,8 +79,6 @@ You’ve come this far, might as well get the latest firmware.
 
 *** 
 ## Fix mariadb
-
-*Stretch uses the Mariadb database instead of MYSQL for two main reasons; Firstly, Mariadb 3 is now the default Raspberry Pi database, and replaces MYSQL in the Raspbian source list. Secondly, Mariadb is open-source*
 
 `sudo systemctl status mariadb.service`
 
