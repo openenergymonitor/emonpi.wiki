@@ -1,15 +1,22 @@
 The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch with the following procedure. 
 
-**Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the latest emonSD image**
+**Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the [latest emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
 
-Since the emonSD currently has the latest version of mosquitto installed from  http://repo.mosquitto.org/debian and this version has [known issues]( with Stretch. It's best to remove mosquitto and the deb sources prior to the upgrade the install the official Stretch package of Mosquitto after the upgrade.
+****
+## Remove Mosquitto
+
+Since the emonSD currently has the latest version of mosquitto installed from  http://repo.mosquitto.org/debian and this version has [known issues](https://community.openenergymonitor.org/t/mosquitto-issues-and-stretch-dietpi/6164/8) with Stretch. It's best to remove mosquitto and the deb sources prior to the upgrade the install the official Stretch package of Mosquitto after the upgrade.
 
 ```
 sudo apt-get purge mosquitto
 sudo rm /etc/apt/sources.list.d/mosquitto-jessie.list 
 ```
 
+## Update to Stretch 
+
 From: http://baddotrobot.com/blog/2017/10/26/upgrade-raspian-jessie-to-stretch/
+
+### Prepare 
 
 ```
 $ sudo apt-get update
@@ -27,7 +34,8 @@ Optionally upgrade the firmware.
 
 `$ sudo rpi-update`
     
-Prepare apt-get
+### Prepare apt-get
+
 Update the sources to apt-get. This replaces “jessie” with “stretch” in the repository locations giving apt-get access to the new version’s binaries.
 
 ```
@@ -42,26 +50,27 @@ Speed up subsequent steps by removing the list change package.
 
 `$ sudo apt-get remove apt-listchanges`
 
-Do the Upgrade
+### Do the Upgrade
 
 ```
 $ sudo apt-get update && sudo apt-get upgrade -y
 $ sudo apt-get dist-upgrade -y
 ```
 
-Cleanup old outdated packages.
+### Cleanup old outdated packages.
 
 `$ sudo apt-get autoremove -y && sudo apt-get autoclean`
 
 Verify with `cat /etc/os-release`.
 
-Update Firmware
+### Update Firmware
+
 You’ve come this far, might as well get the latest firmware.
 
 `$ sudo rpi-update`    
 
 *** 
-Fixing errors:
+## Fix mariadb
 
 `sudo systemctl status mariadb.service`
 
@@ -79,4 +88,10 @@ Change
 Then reload 
 
 `sudo systemctl daemon-reload`
+
+## Install & Configure Mosquitto
+
+```
+sudo apt-get install mosquitto
+```
 
