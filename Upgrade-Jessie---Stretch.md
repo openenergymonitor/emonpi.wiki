@@ -105,4 +105,12 @@ Then reload
 ```
 sudo apt-get install mosquitto
 ```
+Which currently install V1.4.10 (as of 17th May 18)
+Configure mosquitto as before:
+
+```
+sudo nano /etc/mosquitto/mosquitto.conf
+allow_anonymous false
+password_file /etc/mosquitto/passwd
+```
 
