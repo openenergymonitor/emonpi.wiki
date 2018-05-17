@@ -1,0 +1,69 @@
+The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch with the following procedure. 
+
+**Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the latest emonSD image**
+
+From: http://baddotrobot.com/blog/2017/10/26/upgrade-raspian-jessie-to-stretch/
+
+```
+$ sudo apt-get update
+$ sudo apt-get upgrade
+$ sudo apt-get dist-upgrade
+Verify nothing is wrong. Verify no errors are reported after each command. Fix as required (you’re on your own here!).
+```
+
+```
+$ dpkg -C
+$ apt-mark showhold
+```
+
+Optionally upgrade the firmware.
+
+`$ sudo rpi-update`
+    
+Prepare apt-get
+Update the sources to apt-get. This replaces “jessie” with “stretch” in the repository locations giving apt-get access to the new version’s binaries.
+
+```
+$ sudo sed -i 's/jessie/stretch/g' /etc/apt/sources.list    
+$ sudo sed -i 's/jessie/stretch/g' /etc/apt/sources.list.d/raspi.list    
+```
+
+Verify this caught them all. Run the following, expecting no output. If the command returns anything having previously run the sed commands above, it means more files may need tweaking. Run the sed command for each.
+
+`$ grep -lnr jessie /etc/apt`
+Speed up subsequent steps by removing the list change package.
+
+`$ sudo apt-get remove apt-listchanges`
+
+Do the Upgrade
+
+```
+$ sudo apt-get update && sudo apt-get upgrade -y
+$ sudo apt-get dist-upgrade -y
+```
+
+Cleanup old outdated packages.
+
+`$ sudo apt-get autoremove -y && sudo apt-get autoclean`
+
+Verify with `cat /etc/os-release`.
+
+Update Firmware
+You’ve come this far, might as well get the latest firmware.
+
+`$ sudo rpi-update`    
+
+*** 
+Fixing errors:
+
+MariaDB failed to start `Can't create test file /home/pi/data/mysql/emonpi.lower-test`
+From: https://stackoverflow.com/questions/38529205/mariadb-cannot-start-after-update-warning-cant-create-test-file-home-mysql
+
+In
+
+`sudo nano  /lib/systemd/system/mariadb.service`  
+
+Change 
+
+`ProtectHome=true` to `ProtectHome=false`
+
