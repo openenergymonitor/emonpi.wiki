@@ -140,4 +140,7 @@ git pull
 sudo cp ~/emonpi/fstab /etc/fstab
 ```
 
+## Re-enable Apache modrewrite 
+
+Following: https://github.com/emoncms/emoncms/blob/master/docs/LinuxInstall.md#configure-apache
 
