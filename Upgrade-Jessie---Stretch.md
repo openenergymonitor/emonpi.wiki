@@ -123,4 +123,9 @@ RasPi 3B+ requires country code to be set before wifi will activate. Set GB as d
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf 
 country=GB
 ```
+## Fix apache2 (systemd) on read-only FS
+
+Apache2 won't run when file-system is in RO mode after Strech upgrade. The issue was traced back to https://github.com/systemd/systemd/issues/5610. Mounting `/var/tmp` as RW in `tmpfs` fixed the issue. The following entry was added to `/etc/fstab`:
+
+`tmpfs           /var/tmp         tmpfs   nodev,nosuid,size=1M,mode=1777  0  0`
 
