@@ -129,3 +129,5 @@ Apache2 won't run when file-system is in RO mode after Strech upgrade. The issue
 
 `tmpfs           /var/tmp         tmpfs   nodev,nosuid,size=1M,mode=1777  0  0`
 
+`/etc/fstab` is symlinked to `~/emonpi/fstab` and is under version control in the emonpi repo, the above change has been added to fstab the emonpi repo: https://github.com/openenergymonitor/emonpi/commit/f81c282b74bd9e3e99e7426cedff42a8758ba6e4
+
