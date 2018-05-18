@@ -144,3 +144,17 @@ sudo cp ~/emonpi/fstab /etc/fstab
 
 Following: https://github.com/emoncms/emoncms/blob/master/docs/LinuxInstall.md#configure-apache
 
+## Disable Redis persistence 
+
+Comment out save from `/etc/redis/redis.conf`
+
+```
+# save 900 1
+# save 300 10
+# save 60 10000
+```
+
+## To do Upgrade pecl packages ?
+
+printf "extension=mosquitto.so" | sudo tee /etc/php/7.0/mods-available/mosquitto.ini 1>&2
+sudo php5enmod mosquitto
