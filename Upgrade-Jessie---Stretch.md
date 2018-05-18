@@ -125,9 +125,19 @@ country=GB
 ```
 ## Fix apache2 (systemd) on read-only FS
 
-Apache2 won't run when file-system is in RO mode after Strech upgrade. The issue was traced back to https://github.com/systemd/systemd/issues/5610. Mounting `/var/tmp` as RW in `tmpfs` fixed the issue. The following entry was added to `/etc/fstab`:
+Apache2 won't run when file-system is in RO mode after Strech upgrade. The issue was traced back to https://github.com/systemd/systemd/issues/5610. Thanks to Paul, see [forum thread](https://community.openenergymonitor.org/t/dev-work-in-progress-upgrade-emonsd-to-raspbian-stretch-raspberry-pi-3b/7442) Mounting `/var/tmp` as RW in `tmpfs` fixed the issue. The following entry was added to `/etc/fstab`:
 
 `tmpfs           /var/tmp         tmpfs   nodev,nosuid,size=1M,mode=1777  0  0`
 
-`/etc/fstab` is symlinked to `~/emonpi/fstab` and is under version control in the emonpi repo, the above change has been added to fstab the emonpi repo: https://github.com/openenergymonitor/emonpi/commit/f81c282b74bd9e3e99e7426cedff42a8758ba6e4
+~~`/etc/fstab` is symlinked to `~/emonpi/fstab` and is under version control in the emonpi repo, the above change has been added to fstab the emonpi repo: https://github.com/openenergymonitor/emonpi/commit/f81c282b74bd9e3e99e7426cedff42a8758ba6e4~~
+
+Update: it seems Jessie hangs while trying to boot if fstab is symlinked. fstab was copied into place without symlink. Its probably safer this way.
+
+```
+sudo rm /etc/fstab
+cd ~/emonpi
+git pull
+sudo cp ~/emonpi/fstab /etc/fstab
+```
+
 
