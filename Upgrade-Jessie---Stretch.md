@@ -176,7 +176,7 @@ Check `phpinfo()` to check we're running php7
 
 Php7 has changed the default `session.save_path` from `tmp` to `/var/lib/php/sessions`. To make this work on our read-only root file system we will mount `/var/lib/php/sessions` as tmpfs. The corresponding energy was added to `/etc/fstab`:
 
-`tmpfs           /var/lib/php/sessions     tmpfs   nodev,nosuid,size=5M,mode=1777  0  0`
+`tmpfs           /var/lib/php/sessions     tmpfs   nodev,nosuid,nofail,size=5M,mode=1777  0  0`
 
 https://github.com/openenergymonitor/emonpi/commit/f658535d011311c69ba8a39c30738c275f8901a1
 
