@@ -158,3 +158,28 @@ Comment out save from `/etc/redis/redis.conf`
 
 printf "extension=mosquitto.so" | sudo tee /etc/php/7.0/mods-available/mosquitto.ini 1>&2
 sudo php5enmod mosquitto
+
+## Switch from php5 to php7
+
+Stretch has deprecated php5 in favor of php7, let's make the switch:
+
+Check php7 dependencies are all installed:
+
+`sudo apt-get install -y apache2 mariadb-server mysql-client php7.0 libapache2-mod-php7.0 php7.0-mysql php7.0-gd php7.0-opcache php7.0-curl php-pear php7.0-dev php7.0-mcrypt php7.0-common redis-server git build-essential`
+
+From the [Emoncms RasPi install guide](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/readme.md#installation)
+ 
+Disable php5 & enable php7
+
+```
+sudo a2dismod php5
+sudo a2enmod php7.0
+sudo systemctl restart apache2
+```
+
+Check phpinfo() to check we're running php7
+
+Php7 has changed the default `session.save_path` from `tmp` to `/var/lib/php/sessions`. To make this work on our read-only root file system we will mount `/var/lib/php/sessions` as tmpfs. The corresponding energy was added to `/etc/fstab`:
+
+`tmpfs           /var/lib/php/sessions     tmpfs   nodev,nosuid,size=5M,mode=1777  0  0`
+
