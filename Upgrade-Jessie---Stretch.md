@@ -180,3 +180,9 @@ Php7 has changed the default `session.save_path` from `tmp` to `/var/lib/php/ses
 
 https://github.com/openenergymonitor/emonpi/commit/f658535d011311c69ba8a39c30738c275f8901a1
 
+### Mosquitto
+
+sudo apt-get install libmosquitto-dev
+sudo pecl install Mosquitto-alpha
+printf "extension=mosquitto.so" | sudo tee /etc/php/7.0/mods-available/mosquitto.ini 1>&2
+sudo phpenmod mosquitto
