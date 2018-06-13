@@ -117,12 +117,16 @@ password_file /etc/mosquitto/passwd
 ```
 ## Set WiFi country code
 
-RasPi 3B+ requires country code to be set before wifi will activate. Set GB as default with option to change at startup
+RasPi 3B+ requires country code to be set before wifi will activate. Set GB as default with the option to change at startup
 
 ```
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf 
 country=GB
 ```
+Enable WiFi
+
+`sudo rfkill unblock wifi` 
+
 ## Fix apache2 (systemd) on read-only FS
 
 Apache2 won't run when file-system is in RO mode after Strech upgrade. The issue was traced back to https://github.com/systemd/systemd/issues/5610. Thanks to Paul, see [forum thread](https://community.openenergymonitor.org/t/dev-work-in-progress-upgrade-emonsd-to-raspbian-stretch-raspberry-pi-3b/7442) Mounting `/var/tmp` as RW in `tmpfs` fixed the issue. The following entry was added to `/etc/fstab`:
