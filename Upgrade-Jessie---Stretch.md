@@ -189,3 +189,9 @@ https://github.com/openenergymonitor/emonpi/commit/f658535d011311c69ba8a39c30738
     sudo pecl install Mosquitto-alpha
     printf "extension=mosquitto.so" | sudo tee /etc/php/7.0/mods-available/mosquitto.ini 1>&2
     sudo phpenmod mosquitto
+
+## Install raspberrypi-sys-mods
+
+Handles setting Wifi country code and alerting user if not set
+
+`sudo apt-get install raspberrypi-sys-mods`
