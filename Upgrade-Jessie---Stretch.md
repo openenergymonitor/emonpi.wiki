@@ -1,4 +1,10 @@
-**WORK IN PROGRESS THIS GUIDE IS NOT COMPLETE -- DO NOT USE**
+**Used to build emonSD-13Jun18**
+
+emonSD-13June18 Upgraded to Stretch from base Jessie-lite image emonSD-26Oct17. 
+
+This wiki page documents to upgrade process:  
+
+***
 
 The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch with the following procedure. 
 
