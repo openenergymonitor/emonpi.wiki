@@ -40,6 +40,36 @@ or
 ### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
 
+### emonSD-13Jun18
+
+https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch
+
+```
+$ uname -a
+Linux emonpi 4.14.34-v7+ #1110 SMP Mon Apr 16 15:18:51 BST 2018 armv7l GNU/Linux
+```
+
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       3.4G  2.5G  748M  77% /
+devtmpfs        484M     0  484M   0% /dev
+tmpfs           489M     0  489M   0% /dev/shm
+tmpfs           489M   13M  476M   3% /run
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           489M     0  489M   0% /sys/fs/cgroup
+tmpfs           5.0M     0  5.0M   0% /var/lib/php/sessions
+tmpfs            50M  304K   50M   1% /var/log
+tmpfs            40M  6.6M   34M  17% /var/lib/openhab
+tmpfs           1.0M     0  1.0M   0% /var/lib/dhcp
+tmpfs            30M   44K   30M   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /var/tmp
+tmpfs           1.0M  4.0K 1020K   1% /var/cache/unbound
+tmpfs           1.0M  4.0K 1020K   1% /var/lib/dhcpcd5
+/dev/mmcblk0p3  3.5G  126M  3.2G   4% /home/pi/data
+/dev/mmcblk0p1   60M   23M   38M  38% /boot
+tmpfs            98M     0   98M   0% /run/user/1000
+```
 
 ***
 
