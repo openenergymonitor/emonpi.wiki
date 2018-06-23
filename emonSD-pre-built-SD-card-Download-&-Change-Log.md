@@ -39,10 +39,14 @@ or
 
 ### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org)
 
+***
 
 ### emonSD-13Jun18
 
-https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch
+- Raspbian Stretch 
+- Compatiable with RasPi 3B+ (and backward compatiable with older RasPi)
+- [Raspbian Stretch upgrade build notes](https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch)
+
 
 ```
 $ uname -a
