@@ -195,3 +195,22 @@ https://github.com/openenergymonitor/emonpi/commit/f658535d011311c69ba8a39c30738
 Handles setting Wifi country code and alerting user if not set
 
 `sudo apt-get install raspberrypi-sys-mods`
+
+## Disable services 
+
+Disable all the services so they don't start until the tempfs logfile enviroment is created by rc.local. We cna then start the services manually and in the correct order in rc.local
+
+``` 
+  sudo systemctl disable mysql 
+  sudo systemctl disable redis-server 
+  sudo systemctl disable mosquitto 
+  sudo systemctl disable emonhub 
+  sudo systemctl disable emonPiLCD 
+  sudo systemctl disable apache2 
+  sudo systemctl disable feedwriter 
+  sudo systemctl disable mqtt_input
+  sudo systemctl disable lwrfd
+```
+
+See rc.local:
+https://github.com/openenergymonitor/emonpi/blob/master/rc.local_jessieminimal
