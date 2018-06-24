@@ -10,7 +10,7 @@ The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch
 
 **Note: it's not recommended users follow this process, this has been documented for reference. It's please [latest pre-built emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
 
-**Important:** RasPi3B+ has a higher power requirement. Ensure a good quality PSU (2A seems to work, 2.5A recommended) with a 20 AWG USB power cable. The power light on the Pi should stay red all the time if the red LED goes out this indicates a low voltage warning. See `dmesg`. We have underclocked the 3B+ back t0 1.2Ghz (same as 3B) ttry and reduce the power requirement. See below. 
+**Important:** RasPi3B+ has a higher power requirement. Ensure a good quality PSU (2A seems to work, 2.5A recommended) with a 20 AWG USB power cable. The power LED on the Pi should stay red all the time if the red LED goes out this indicates a low voltage warning. See `dmesg`. We have underclocked the 3B+ back t0 1.2Ghz (same as 3B) try and reduce the power requirement. See this great article on USB cable voltage drop vs conductor thickness: http://goughlui.com/2014/10/01/usb-cable-resistance-why-your-phonetablet-might-be-charging-slow/
 
 Form thread reference (big thanks to Paul Reed, pb66 and others): 
 https://community.openenergymonitor.org/t/raspbian-stretch/5096
