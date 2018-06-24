@@ -8,7 +8,9 @@ This wiki page documents to upgrade process:
 
 The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch with the following procedure. 
 
-**Note: it's not recommended users follow this process, this has been documented for reference. It's recommended to use the [latest emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
+**Note: it's not recommended users follow this process, this has been documented for reference. It's please [latest pre-built emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
+
+**Important:** RasPi3B+ has a higher power requirement. Ensure a good quality PSU (2A seems to work, 2.5A recommended) with a 20 AWG USB power cable. The power light on the Pi should stay red all the time if the red LED goes out this indicates a low voltage warning. See `dmesg`. We have underclocked the 3B+ back t0 1.2Ghz (same as 3B) ttry and reduce the power requirement. See below. 
 
 Form thread reference (big thanks to Paul Reed, pb66 and others): 
 https://community.openenergymonitor.org/t/raspbian-stretch/5096
@@ -215,7 +217,7 @@ Disable all the services so they don't start until the tempfs logfile enviroment
   sudo systemctl disable lwrfd
 ```
 
-See rc.local:
+See rc.local (note the same Jessieminimal rc.local is used for this Stretch image):
 https://github.com/openenergymonitor/emonpi/blob/master/rc.local_jessieminimal
 
 ## Install latest RasPi 3B+ on-board WiFi drivers 
@@ -224,6 +226,7 @@ https://github.com/openenergymonitor/emonpi/blob/master/rc.local_jessieminimal
 sudo apt remove firmware-brcm80211
 sudo apt install firmware-brcm80211
 ```
+Forum thread: https://www.raspberrypi.org/forums/viewtopic.php?t=216616
 
 # Underclock to 1.2Ghz
 
