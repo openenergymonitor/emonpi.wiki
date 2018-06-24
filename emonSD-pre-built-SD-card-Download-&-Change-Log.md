@@ -43,6 +43,13 @@ or
 
 ### emonSD-13Jun18
 
+[Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Oct18.img.zip)
+
+```
+(.img) MD5: 80375db80559be094cc7a868bd248c2d
+(.zip) MD5: ee98edfc46dd8579bdbbb15979c3f30b   
+```
+
 - Raspbian Stretch 
 - Compatiable with RasPi 3B+ (and backward compatiable with older RasPi)
 - [Raspbian Stretch upgrade build notes](https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch)
