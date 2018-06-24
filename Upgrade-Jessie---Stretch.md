@@ -125,7 +125,7 @@ password_file /etc/mosquitto/passwd
 ```
 ## Set WiFi country code
 
-RasPi 3B+ requires country code to be set before wifi will activate. Set GB as default with the option to change at startup
+RasPi 3B+ requires country code to be set before wifi will activate. Set GB as default with the option to change at startup. We have added a setup option to emoncms-setup module to set the country. 
 
 ```
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf 
@@ -143,14 +143,9 @@ Apache2 won't run when file-system is in RO mode after Strech upgrade. The issue
 
 ~~`/etc/fstab` is symlinked to `~/emonpi/fstab` and is under version control in the emonpi repo, the above change has been added to fstab the emonpi repo: https://github.com/openenergymonitor/emonpi/commit/f81c282b74bd9e3e99e7426cedff42a8758ba6e4~~
 
-Update: it seems Jessie hangs while trying to boot if fstab is symlinked. fstab was copied into place without symlink. Its probably safer this way.
+Update: we have added a new dedicated fstab for Stretch which is symlinked
 
-```
-sudo rm /etc/fstab
-cd ~/emonpi
-git pull
-sudo cp ~/emonpi/fstab /etc/fstab
-```
+https://github.com/openenergymonitor/emonpi/blob/master/fstab-stretch
 
 ## Re-enable Apache modrewrite 
 
@@ -229,3 +224,16 @@ https://github.com/openenergymonitor/emonpi/blob/master/rc.local_jessieminimal
 sudo apt remove firmware-brcm80211
 sudo apt install firmware-brcm80211
 ```
+
+# Underclock to 1.2Ghz
+
+The RasPi 3B ran at 1.2Ghz, the same chip on the rasPi 3B+ is overclocked by default to 1.4Ghz. It was found the higher clock speed caused Wifi instability due to increased power requirements. Since we don't need the extra speed we can underclock the 3B+ back t0 1.5GHz. This will also reduce the temperature. 
+
+Add to `/boot/config.txt`
+
+``
+arm_freq=900
+arm_freq_min=600
+``
+
+Check with `lscpu | grep "MHz`
