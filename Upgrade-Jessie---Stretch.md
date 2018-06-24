@@ -10,7 +10,7 @@ The Raspberry Pi 3 B+ requires Debian Stretch. Jessie can be upgraded to stretch
 
 **Note: it's not recommended users follow this process, this has been documented for reference. It's please [latest pre-built emonSD image](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)**
 
-**Important:** RasPi3B+ has a higher power requirement. Ensure a good quality PSU (2A seems to work, 2.5A recommended) with a 20 AWG USB power cable. The power LED on the Pi should stay red all the time if the red LED goes out this indicates a low voltage warning. See `dmesg`. We have underclocked the 3B+ back t0 1.2Ghz (same as 3B) try and reduce the power requirement. See this great article on USB cable voltage drop vs conductor thickness: http://goughlui.com/2014/10/01/usb-cable-resistance-why-your-phonetablet-might-be-charging-slow/
+**Important:** RasPi3B+ has a higher power requirement. Ensure a good quality PSU (2A seems to work, 2.5A recommended) with a 20 AWG USB power cable. The power LED on the Pi should stay red all the time if the red LED goes out this indicates a low voltage warning. See `dmesg`. We have underclocked the 3B+ back to 1.2Ghz (same as 3B) to reduce the power requirement. See this great article on USB cable voltage drop vs conductor thickness: http://goughlui.com/2014/10/01/usb-cable-resistance-why-your-phonetablet-might-be-charging-slow/
 
 Form thread reference (big thanks to Paul Reed, pb66 and others): 
 https://community.openenergymonitor.org/t/raspbian-stretch/5096
@@ -21,9 +21,9 @@ Stretch uses the Mariadb database instead of MYSQL for two main reasons;
 Firstly, Mariadb 3 is now the default Raspberry Pi database, and replaces MYSQL in the Raspbian source list.
 Secondly, Mariadb is open-source, which fits nicely into the ethos of emoncms.
 
-Other notable changes are that it uses PHP v7.0, and php-redis v3.1.1 and many other updated modules.
+Other notable changes are that it uses PHP v7.0, and php-redis v3.1.1. Most other modules/packages have been also updated.
 
-See this excellant overview of the changes from Jessie > Stretch: https://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip-address/37921#37921
+See this excellant overview of the OS level changes from Jessie > Stretch: https://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip-address/37921#37921
 
 ****
 ## Remove Mosquitto
