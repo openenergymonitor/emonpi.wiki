@@ -189,6 +189,12 @@ Php7 has changed the default `session.save_path` from `tmp` to `/var/lib/php/ses
 
 https://github.com/openenergymonitor/emonpi/commit/f658535d011311c69ba8a39c30738c275f8901a1
 
+Now we're up and running php7 we need to make the same changes to `php.ini` for php7 for the backup module to work:
+
+`sudo nano /etc/php/7.0/apache2/php.ini`
+
+See setup section in readme: https://github.com/emoncms/backup
+
 ### Mosquitto Client
 
     sudo pecl install Mosquitto-alpha
