@@ -222,3 +222,9 @@ Disable all the services so they don't start until the tempfs logfile enviroment
 
 See rc.local:
 https://github.com/openenergymonitor/emonpi/blob/master/rc.local_jessieminimal
+
+## Remove /etc/network/interfaces 
+
+It does nothing on Jessie, dhcpd and wpa is used to configure networks. 
+
+sudo rm /etc/network/interfaces
