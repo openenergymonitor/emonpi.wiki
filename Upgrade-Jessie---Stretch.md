@@ -223,18 +223,6 @@ Disable all the services so they don't start until the tempfs logfile enviroment
 See rc.local:
 https://github.com/openenergymonitor/emonpi/blob/master/rc.local_jessieminimal
 
-## Clear /etc/network/interfaces 
-
-It does nothing on Jessie, dhcpd and wpa is used to configure networks. Restore to default state
-
-```
-# Please note that this file is written to be used with dhcpcd
-# For static IP, consult /etc/dhcpcd.conf and 'man dhcpcd.conf'
-
-# Include files from /etc/network/interfaces.d:
-source-directory /etc/network/interfaces.d
-```
-
 ## Install latest RasPi 3B+ on-board WiFi drivers 
 
 ```
