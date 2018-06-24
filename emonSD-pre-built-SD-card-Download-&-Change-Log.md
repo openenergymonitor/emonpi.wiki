@@ -12,7 +12,7 @@ The Image version can be identified in three ways:
 
 `$ sudo ls /boot | grep emonSD`
 
-**​All emonSD images have:**
+**All emonSD images have:**
 
 *   **Read-only root file system**
 *   4GB min SD card size, 8GB  recommended *(shop bought emonSD cards are expanded to 8GB)*
@@ -43,7 +43,7 @@ or
 
 ### emonSD-13Jun18
 
-[Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Oct18.img.zip)
+[Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Jun18.img.zip)
 
 ```
 (.img) MD5: 80375db80559be094cc7a868bd248c2d
@@ -51,8 +51,9 @@ or
 ```
 
 - Raspbian Stretch 
-- Compatiable with RasPi 3B+ (and backward compatiable with older RasPi)
+- Compatible with RasPi 3B+ (and backward compatible with older RasPi)
 - [Raspbian Stretch upgrade build notes](https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch)
+- **Important note:** RasPi 3B+ requires 2A min (2.5A recommended USB 5V PSU) with 20 AWG power cable. Ideally not longer than 1m in order to provide sufficient power. WiFi may be unstable (especially WiFi AP hotspot) if the voltage is low. The red LED on the RasPi should be lit up continuously to indicate sufficient voltage. All emonPi/emonBase units brought from the OpenEnergyMonitor shop will be shipped with the correct PSU & cable.   
 
 
 ```
@@ -143,7 +144,7 @@ Uptime	16:04:08 up 6 min, 1 user, load average: 0.09, 0.17, 0.09
 HTTP	Server	Apache/2.4.10 (Raspbian) HTTP/1.1 CGI/1.1 80
 Database	Version	MySQL 5.5.57-0+deb8u1
 Host	localhost (127.0.0.1)
-Date	2017-10-27 16:04:08 (UTC 00:00‌​)
+Date	2017-10-27 16:04:08 (UTC 00:00‌)
 Stats	Uptime: 82668 Threads: 3 Questions: 196 Slow queries: 0 Opens: 59 Flush tables: 1 Open tables: 51 Queries per second avg: 0.002
 Redis	Version	2.8.17
 Host	localhost:6379 (127.0.0.1)
@@ -246,7 +247,7 @@ Uptime	00:52:38 up 5 min, 1 user, load average: 0.76, 0.65, 0.31
 HTTP	Server	Apache/2.4.10 (Raspbian) HTTP/1.1 CGI/1.1 80
 Database	Version	MySQL 5.5.52-0+deb8u1
 Host	localhost (127.0.0.1)
-Date	2016-11-01 00:52:38 (UTC 00:00‌​)
+Date	2016-11-01 00:52:38 (UTC 00:00‌)
 Stats	Uptime: 5583 Threads: 3 Questions: 1699 Slow queries: 0 Opens: 61 Flush tables: 1 Open tables: 50 Queries per second avg: 0.304
 Redis	Version	2.8.17
 Host	localhost:6379 (127.0.0.1)
@@ -358,7 +359,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   [Emoncms Graph vis module](https://github.com/emoncms/graph) included and set as default feedviewer
 *   service-runner extended to include emonPi update as well as backup import/export. Real-time logviewer and responsive emonPi update starting
 *   [Backup & restore module fixes](https://github.com/emoncms/backup) Fix 20Mb import file PHP upload limit removed
-* Service-runner method for executing backup imports, exports and update process​
+* Service-runner method for executing backup imports, exports and update process
 
 ***
 
@@ -370,10 +371,10 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   LightWave RF OOK
 *   NodeRED 
 *   OpenHab
-*   ​Mosquitto MQTT with authentication (port open) 
+*   Mosquitto MQTT with authentication (port open) 
 *   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
-*   Includes service-runner method for executing backup imports, exports and update process​
+*   Includes service-runner method for executing backup imports, exports and update process
 * Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 ***
@@ -382,7 +383,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 [Forum Thread](http://openenergymonitor.org/emon/node/12189)
 
-*   **​**Based on RASPBIAN JESSIE LITE (2015-11-21) 
+*   ****Based on RASPBIAN JESSIE LITE (2015-11-21) 
 *   LightWave RF OOK
 *   NodeRED 
 *   OpenHab
