@@ -21,6 +21,8 @@ Secondly, Mariadb is open-source, which fits nicely into the ethos of emoncms.
 
 Other notable changes are that it uses PHP v7.0, and php-redis v3.1.1 and many other updated modules.
 
+See this excellant overview of the changes from Jessie > Stretch: https://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip-address/37921#37921
+
 ****
 ## Remove Mosquitto
 
