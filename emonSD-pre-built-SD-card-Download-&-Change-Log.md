@@ -41,7 +41,7 @@ or
 
 ***
 
-### emonSD-13Jun18
+### emonSD-13Jun18 (Beta) 
 
 [Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Jun18.img.zip)
 
@@ -85,7 +85,7 @@ tmpfs            98M     0   98M   0% /run/user/1000
 
 ***
 
-### emonSD-26Oct17
+### emonSD-26Oct17 (Stable) 
 
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
 
@@ -96,6 +96,7 @@ tmpfs            98M     0   98M   0% /run/user/1000
 New changes compared with previous release, [SD-card-build.md](https://github.com/openenergymonitor/emonpi/blob/master/docs/SD-card-build.md) has been updated:
 
 - Based on Debian Raspbian Jessie minimal, updated to latest packages, kernel and firmware. Includes patch for [KRACK WPA vulnerability](https://www.krackattacks.com/):
+- Compatible with Raspberry Pi 2/3 (not zero or 3B+)
 
 ```
 $ uname -a
