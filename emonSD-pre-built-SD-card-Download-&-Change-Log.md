@@ -43,6 +43,8 @@ or
 
 ### emonSD-13Jun18 (Beta) 
 
+**This image is currently in Beta, there are some known WiFi AP stability issues which affect the WiFi setup wizard. If connecting via Ethernet to setup WiFi or using only Ethernet all functions seem to be working fine YMMV. Please report any bugs to the forum**
+
 [Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Jun18.img.zip)
 
 ```
@@ -388,7 +390,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   LightWave RF OOK
 *   NodeRED 
 *   OpenHab
-*   ​Mosquitto MQTT with authentication (port open) 
+*   Mosquitto MQTT with authentication (port open) 
 * Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
 
 ***
