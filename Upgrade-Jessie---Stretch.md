@@ -241,8 +241,8 @@ The RasPi 3B ran at 1.2Ghz, the same chip on the rasPi 3B+ is overclocked by def
 Add to `/boot/config.txt`
 
 ``
-arm_freq=900
+arm_freq=1200
 arm_freq_min=600
 ``
 
-Check with `lscpu | grep "MHz`
+Check with `lscpu | grep "MHz"`
