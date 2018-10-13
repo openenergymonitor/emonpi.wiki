@@ -41,52 +41,6 @@ or
 
 ***
 
-### emonSD-13Jun18 (Beta) 
-
-**This image is currently in Beta, there are some known WiFi AP stability issues which affect the WiFi setup wizard. If connecting via Ethernet to setup WiFi or using only Ethernet all functions seem to be working fine YMMV. Please report any bugs to the forum**
-
-[Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Jun18.img.zip)
-
-```
-(.img) MD5: 80375db80559be094cc7a868bd248c2d
-(.zip) MD5: ee98edfc46dd8579bdbbb15979c3f30b   
-```
-
-- Raspbian Stretch 
-- Compatible with RasPi 3B+ (and backward compatible with older RasPi)
-- [Raspbian Stretch upgrade build notes](https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch)
-- **Important note:** RasPi 3B+ requires 2A min (2.5A recommended USB 5V PSU) with 20 AWG power cable. Ideally not longer than 1m in order to provide sufficient power. WiFi may be unstable (especially WiFi AP hotspot) if the voltage is low. The red LED on the RasPi should be lit up continuously to indicate sufficient voltage. All emonPi/emonBase units brought from the OpenEnergyMonitor shop will be shipped with the correct PSU & cable.   
-
-
-```
-$ uname -a
-Linux emonpi 4.14.34-v7+ #1110 SMP Mon Apr 16 15:18:51 BST 2018 armv7l GNU/Linux
-```
-
-```
-$ df -h
-Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       3.4G  2.5G  748M  77% /
-devtmpfs        484M     0  484M   0% /dev
-tmpfs           489M     0  489M   0% /dev/shm
-tmpfs           489M   13M  476M   3% /run
-tmpfs           5.0M  4.0K  5.0M   1% /run/lock
-tmpfs           489M     0  489M   0% /sys/fs/cgroup
-tmpfs           5.0M     0  5.0M   0% /var/lib/php/sessions
-tmpfs            50M  304K   50M   1% /var/log
-tmpfs            40M  6.6M   34M  17% /var/lib/openhab
-tmpfs           1.0M     0  1.0M   0% /var/lib/dhcp
-tmpfs            30M   44K   30M   1% /tmp
-tmpfs           1.0M     0  1.0M   0% /var/tmp
-tmpfs           1.0M  4.0K 1020K   1% /var/cache/unbound
-tmpfs           1.0M  4.0K 1020K   1% /var/lib/dhcpcd5
-/dev/mmcblk0p3  3.5G  126M  3.2G   4% /home/pi/data
-/dev/mmcblk0p1   60M   23M   38M  38% /boot
-tmpfs            98M     0   98M   0% /run/user/1000
-```
-
-***
-
 ### emonSD-26Oct17 (Stable) 
 
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
@@ -444,3 +398,47 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 # Development 
 
 [Moved to emonSD-dev](https://github.com/openenergymonitor/emonpi/wiki/emonSD-dev)
+
+### emonSD-13Jun18 (Beta) 
+
+**This image is currently in Beta, there are some known WiFi AP stability issues which affect the WiFi setup wizard. If connecting via Ethernet to setup WiFi or using only Ethernet all functions seem to be working fine YMMV. Please report any bugs to the forum**
+
+[Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Jun18.img.zip)
+
+```
+(.img) MD5: 80375db80559be094cc7a868bd248c2d
+(.zip) MD5: ee98edfc46dd8579bdbbb15979c3f30b   
+```
+
+- Raspbian Stretch 
+- Compatible with RasPi 3B+ (and backward compatible with older RasPi)
+- [Raspbian Stretch upgrade build notes](https://github.com/openenergymonitor/emonpi/wiki/Upgrade-Jessie---Stretch)
+- **Important note:** RasPi 3B+ requires 2A min (2.5A recommended USB 5V PSU) with 20 AWG power cable. Ideally not longer than 1m in order to provide sufficient power. WiFi may be unstable (especially WiFi AP hotspot) if the voltage is low. The red LED on the RasPi should be lit up continuously to indicate sufficient voltage. All emonPi/emonBase units brought from the OpenEnergyMonitor shop will be shipped with the correct PSU & cable.   
+
+
+```
+$ uname -a
+Linux emonpi 4.14.34-v7+ #1110 SMP Mon Apr 16 15:18:51 BST 2018 armv7l GNU/Linux
+```
+
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       3.4G  2.5G  748M  77% /
+devtmpfs        484M     0  484M   0% /dev
+tmpfs           489M     0  489M   0% /dev/shm
+tmpfs           489M   13M  476M   3% /run
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           489M     0  489M   0% /sys/fs/cgroup
+tmpfs           5.0M     0  5.0M   0% /var/lib/php/sessions
+tmpfs            50M  304K   50M   1% /var/log
+tmpfs            40M  6.6M   34M  17% /var/lib/openhab
+tmpfs           1.0M     0  1.0M   0% /var/lib/dhcp
+tmpfs            30M   44K   30M   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /var/tmp
+tmpfs           1.0M  4.0K 1020K   1% /var/cache/unbound
+tmpfs           1.0M  4.0K 1020K   1% /var/lib/dhcpcd5
+/dev/mmcblk0p3  3.5G  126M  3.2G   4% /home/pi/data
+/dev/mmcblk0p1   60M   23M   38M  38% /boot
+tmpfs            98M     0   98M   0% /run/user/1000
+```
