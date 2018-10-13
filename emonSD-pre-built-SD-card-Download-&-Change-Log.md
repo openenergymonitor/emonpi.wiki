@@ -399,9 +399,9 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 
 [Moved to emonSD-dev](https://github.com/openenergymonitor/emonpi/wiki/emonSD-dev)
 
-### emonSD-13Jun18 (Beta) 
+### emonSD-13Jun18 (Beta)
 
-**This image is currently in Beta, there are some known WiFi AP stability issues which affect the WiFi setup wizard. If connecting via Ethernet to setup WiFi or using only Ethernet all functions seem to be working fine YMMV. Please report any bugs to the forum**
+**This image is currently in Beta, there are several known issues, it is recommended to use the emonSD-26Oct17 image.**
 
 [Download (1.6GB)](http://files.openenergymonitor.org/emonSD-13Jun18.img.zip)
 
