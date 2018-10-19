@@ -64,7 +64,7 @@ The information you need is the unit size (512 bytes) and the largest end block 
 
 # New Image Checklist
 
-- First bootupdate (~/data/emonpiupdatel.log) should not exist until first boot
+- First bootupdate (~/data/emonpiupdate.log) should not exist until first boot
 - Log rotate 
 - Check logfiles
 - Check services 
@@ -74,6 +74,5 @@ The information you need is the unit size (512 bytes) and the largest end block 
 Add emonSD-XXX name to 'allowed list' in the following scripts:
 
 - `service-runner-update.sh`
-- `emoncmsupdate.sh`
 
 
