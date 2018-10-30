@@ -43,7 +43,7 @@ or
 
 ## emonSD-30Oct18
 
-[Download (1.2GB)](http://files.openenergymonitor.org/emonSD-30Oct18.img.zip)
+[Download (1.2GB)](http://files.openenergymonitor.org/emonSD-30Oct18.zip)
 
 ```
 (.img) MD5: 8d4e1ffebe4db4ce2f87c4acd25960c9
