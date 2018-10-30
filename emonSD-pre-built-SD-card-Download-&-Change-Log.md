@@ -47,7 +47,7 @@ or
 
 ```
 (.img) MD5: eb24460efcd8af7bc568415002581649
-(.zip) MD5: 
+(.zip) MD5: 0c6cbfc59403ba536ad7c0120bb687e5
 ```
 
 - Based on Debian Raspbian Stretch minimal 
