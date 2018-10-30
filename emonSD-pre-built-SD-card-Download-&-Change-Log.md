@@ -46,8 +46,8 @@ or
 [Download (1.2GB)](http://files.openenergymonitor.org/emonSD-30Oct18.zip)
 
 ```
-(.img) MD5: 8d4e1ffebe4db4ce2f87c4acd25960c9
-(.zip) MD5: 0cf79738c7b4e4adc5ac876cc4cbae49
+(.img) MD5: eb24460efcd8af7bc568415002581649
+(.zip) MD5: 
 ```
 
 - Based on Debian Raspbian Stretch minimal 
