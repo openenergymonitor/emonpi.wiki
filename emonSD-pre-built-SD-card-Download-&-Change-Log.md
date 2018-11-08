@@ -8,7 +8,7 @@ The Image version can be identified in three ways:
 
 **2. Emoncms admin interface** - view the emonSD version in the local Emoncms admin interface.
 
-**3. Look for file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
+**3. Look for a file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
 
 `$ sudo ls /boot | grep emonSD`
 
@@ -41,7 +41,7 @@ or
 
 ***
 
-## emonSD-30Oct18
+## emonSD-30Oct18 (Stable)
 
 #### Download (1.2GB)
 
@@ -57,7 +57,7 @@ or
 - Compatible with Raspberry Pi 3 & 3B+ (minor change required for Pi2*)
 - [No longer use read-only root file system](https://community.openenergymonitor.org/t/new-emonsd-dropping-read-only-root-filesystem-requirement/8293)
 - Emoncms data is logged to low-write ext2 partition mounted in `~/data`
-- Log partition `/var/log` mounted as tmpfs, non persistent between boots
+- Log partition `/var/log` mounted as tmpfs, non-persistent between boots
 - [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
 - OpenHAB & NodeRED removed, can easily be installed via apt-get
 
@@ -141,12 +141,12 @@ tmpfs            98M     0   98M   0% /run/user/1000
 
 **Known Issues**
 
-- Current bug in rpi-gpio 0.6.4 causes LCD push button to stop working, solution is to continue using 0.6.3 `pip install RPi.GPIO==0.6.3`. [Open issue](https://github.com/RPi-Distro/python-gpiozero/issues/687).
-- Mosquitto 1.4.10 is included in this release, this is a downgrade from 1.4.14 included in the previous image (emonSD-26Oct17). This is because 1.4.10 is the current stable Stretch apt release. Newer version can be manually installed if required https://mosquitto.org/download/
+- Current bug in rpi-gpio 0.6.4 causes LCD push button to stop working, a solution is to continue using 0.6.3 `pip install RPi.GPIO==0.6.3`. [Open issue](https://github.com/RPi-Distro/python-gpiozero/issues/687).
+- Mosquitto 1.4.10 is included in this release, this is a downgrade from 1.4.14 included in the previous image (emonSD-26Oct17). This is because 1.4.10 is the current stable Stretch apt release. A newer version can be manually installed if required https://mosquitto.org/download/
 
 ***
 
-### emonSD-26Oct17 (Stable) 
+### emonSD-26Oct17  
 
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
 
@@ -476,7 +476,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   LightWave RF OOK
 *   NodeRED 
 *   OpenHab
-*   ​Mosquitto MQTT with authentication (port open) 
+*   Mosquitto MQTT with authentication (port open) 
 
 ***
 
@@ -487,7 +487,7 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   **Shipped on all emonPi's Jun15-March16**
 *   Emoncms V8 
 *   2015-05-05 version of Raspbian 
-*   Mosquitto MQTT with no authentication (port closed) **​**
+*   Mosquitto MQTT with no authentication (port closed) ****
 
 ***
 
