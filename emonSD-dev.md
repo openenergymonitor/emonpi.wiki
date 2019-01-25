@@ -1,16 +1,12 @@
 
 ## For the future builds
 
-* [Consider Home Assistant?](https://github.com/openenergymonitor/oem_home-assistant)
-* Consider increasing to 8GB default. Increase root partition & expand data to fill the card [forum thread](https://community.openenergymonitor.org/t/increase-emonsd-pre-built-sd-card-to-8gb-min/1730/4)
-* [Consider OpenHAB 2?](https://community.openenergymonitor.org/t/install-openhab2-on-emonsd-emonpi/1741/8)
-* [Raspberry Pi watchdog](http://www.switchdoc.com/2014/11/reliable-projects-using-internal-watchdog-timer-raspberry-pi/)
+* [Feedwriter systemd](https://community.openenergymonitor.org/t/development-feedwriter-systemd-service/9181)
+* MQTT remote access 
+* Docker 
 * [php-redis 3.11 update?](https://community.openenergymonitor.org/t/php-redis-version/3124/11) - WAIT until ARM issue with redis is fixed [github issue](https://github.com/emoncms/emoncms/issues/660) | [phpredis issue](https://github.com/phpredis/phpredis/issues/1156)
 
-### TODO: emonSD-13Jun18
 
-- Fix setting clock frequency on older Pi boards. Need to autodetect :https://community.openenergymonitor.org/t/beta-test-emonsd-13jun18-image-on-raspberry-pi-2b/7923
-- Fix WiFi AP mode setup 
 
 ### DONE : emonSD Oct 2017
 
