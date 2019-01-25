@@ -3,7 +3,8 @@
 
 * [Feedwriter systemd](https://community.openenergymonitor.org/t/development-feedwriter-systemd-service/9181)
 * MQTT remote access 
-* Docker 
+* Emoncms find local discovery https://github.com/emoncms/find
+* Docker hypervisor
 * [php-redis 3.11 update?](https://community.openenergymonitor.org/t/php-redis-version/3124/11) - WAIT until ARM issue with redis is fixed [github issue](https://github.com/emoncms/emoncms/issues/660) | [phpredis issue](https://github.com/phpredis/phpredis/issues/1156)
 
 
