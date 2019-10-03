@@ -48,7 +48,7 @@ or
 (.img) MD5: 07475bf41f49cfc93993a7655f32cfd7
 (.zip) MD5: bf1e5821f6ca19b6b0e081e8980e3f62
 ```
-
+- Built using EmonScripts emoncms installation script, see [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
 - Based on Debian Raspbian Buster minimal 
 - Compatible with Raspberry Pi 3, 3B+ & 4
 - Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
@@ -93,16 +93,6 @@ tmpfs            98M     0   98M   0% /run/user/1000
 ```
 Server Information
 -----------------------
-
-Services
-	emonhub :	 Active Running
-	emoncms_mqtt :	 Active Running
-	feedwriter :	 Active Running - sleep 300s 0 feed points pending write
-	service-runner :	 Active Running
-	emonPiLCD :	 Activating Auto-restart
-	redis-server :	 Active Running
-	mosquitto :	 Active Running
-	demandshaper :	 Active Running
 
 Emoncms
 	Version :	 low-write 10.1.8
@@ -168,19 +158,6 @@ MQTT Server
 PHP
 	Version :	 7.3.9-1~deb10u1 (Zend Version 3.3.9)
 	Modules :	 apache2handler | calendar v7.3.9-1~deb10u1 | Core v7.3.9-1~deb10u1 | ctype v7.3.9-1~deb10u1 | curl v7.3.9-1~deb10u1 | date v7.3.9-1~deb10u1 | dom v20031129 | exif v7.3.9-1~deb10u1 | fileinfo v7.3.9-1~deb10u1 | filter v7.3.9-1~deb10u1 | ftp v7.3.9-1~deb10u1 | gd v7.3.9-1~deb10u1 | gettext v7.3.9-1~deb10u1 | hash v7.3.9-1~deb10u1 | iconv v7.3.9-1~deb10u1 | json v1.7.0 | libxml v7.3.9-1~deb10u1 | mbstring v7.3.9-1~deb10u1 | mosquitto v0.4.0 | mysqli v7.3.9-1~deb10u1 | mysqlnd vmysqlnd 5.0.12-dev - 20150407 - $Id: 7cc7cc96e675f6d72e5cf0f267f48e167c2abb23 $ | openssl v7.3.9-1~deb10u1 | pcre v7.3.9-1~deb10u1 | PDO v7.3.9-1~deb10u1 | pdo_mysql v7.3.9-1~deb10u1 | Phar v7.3.9-1~deb10u1 | posix v7.3.9-1~deb10u1 | readline v7.3.9-1~deb10u1 | redis v5.0.2 | Reflection v7.3.9-1~deb10u1 | session v7.3.9-1~deb10u1 | shmop v7.3.9-1~deb10u1 | SimpleXML v7.3.9-1~deb10u1 | sockets v7.3.9-1~deb10u1 | sodium v7.3.9-1~deb10u1 | SPL v7.3.9-1~deb10u1 | standard v7.3.9-1~deb10u1 | sysvmsg v7.3.9-1~deb10u1 | sysvsem v7.3.9-1~deb10u1 | sysvshm v7.3.9-1~deb10u1 | tokenizer v7.3.9-1~deb10u1 | wddx v7.3.9-1~deb10u1 | xml v7.3.9-1~deb10u1 | xmlreader v7.3.9-1~deb10u1 | xmlwriter v7.3.9-1~deb10u1 | xsl v7.3.9-1~deb10u1 | Zend OPcache v7.3.9-1~deb10u1 | zlib v7.3.9-1~deb10u1
-
-Client Information
------------------------
-
-HTTP
-	Browser :	 Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:68.0) Gecko/20100101 Firefox/68.0
-	Language :	 en-GB,en;q=0.5
-
-Window
-	Size :	 1845 x 957
-
-Screen
-	Resolution :	 1920 x 1080
 ```
 
 **Known Issues**
