@@ -48,7 +48,7 @@ or
 (.img) MD5: 07475bf41f49cfc93993a7655f32cfd7
 (.zip) MD5: bf1e5821f6ca19b6b0e081e8980e3f62
 ```
-- Built using EmonScripts emoncms installation script, see [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
+- Built using EmonScripts emoncms installation script, see<br> [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
 - Based on Debian Raspbian Buster minimal 
 - Compatible with Raspberry Pi 3, 3B+ & 4
 - Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
