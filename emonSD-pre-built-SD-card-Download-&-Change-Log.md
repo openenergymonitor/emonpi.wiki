@@ -12,7 +12,7 @@ The Image version can be identified in three ways:
 
 `$ sudo ls /boot | grep emonSD`
 
-8GB  recommended *(shop bought emonSD cards are expanded to 8GB)*
+8GB/16GB  recommended *(shop bought emonSD cards are expanded to 16GB)*
 
 ***
 
@@ -37,7 +37,9 @@ or
 
 ***
 
-## emonSD-02Oct19 (Beta - currently in testing)
+## emonSD-02Oct19 (BETA - currently in testing)
+
+[Forum Thread](https://community.openenergymonitor.org/t/emonsd-02oct19-beta-currently-in-testing/12077/11)
 
 #### Download (900 MB)
 
@@ -164,7 +166,7 @@ PHP
 
 ***
 
-## emonSD-30Oct18 (Stable)
+## emonSD-30Oct18 (STABLE)
 
 #### Download (1.2GB)
 
