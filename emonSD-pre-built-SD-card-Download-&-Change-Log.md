@@ -44,6 +44,7 @@ or
 #### Download (1.1 GB)
 
 - [UK Server](http://files.openenergymonitor.org/emonSD-17Oct19.img.zip)
+- [Canada Server](https://distanthost.com/oem/emonSD-17Oct19.img.zip)
 
 (elidible for updates)
 ```
