@@ -37,9 +37,9 @@ or
 
 ***
 
-## emonSD-17Oct19 (BETA - currently in testing)
+## emonSD-17Oct19
 
-[Forum Thread](https://community.openenergymonitor.org/t/emonsd-17oct19-beta-currently-in-testing/)
+[Forum Thread](https://community.openenergymonitor.org/t/emonsd-17oct19-release/12231)
 
 #### Download (1.1 GB)
 
