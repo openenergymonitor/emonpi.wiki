@@ -37,7 +37,7 @@ or
 
 ***
 
-## emonSD-17Oct19
+## emonSD-17Oct19 (Stable)
 
 [Forum Thread](https://community.openenergymonitor.org/t/emonsd-17oct19-release/12231)
 
@@ -179,7 +179,7 @@ Pi
 
 ***
 
-## emonSD-30Oct18 (STABLE)
+## emonSD-30Oct18
 
 #### Download (1.2GB)
 
