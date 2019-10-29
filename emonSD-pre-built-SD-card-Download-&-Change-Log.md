@@ -12,7 +12,7 @@ The Image version can be identified in three ways:
 
 `$ sudo ls /boot | grep emonSD`
 
-8GB/16GB  recommended *(shop bought emonSD cards are expanded to 16GB)*
+16GB  recommended *(shop bought emonSD cards are expanded to 16GB)*
 
 ***
 
@@ -20,7 +20,9 @@ The Image version can be identified in three ways:
 
 ### b.) Self install using the [EmonScripts](https://github.com/openenergymonitor/EmonScripts)
 
-### c.) Download image & flash to SD card: (as at 17 Oct 19 only works for 16GB SD Cards - larger cards will have unused space)
+### c.) Download image & flash to SD card: 
+
+**(as at 17 Oct 19 only works for 16GB SD Cards - larger cards will have unused space)**
 
 * Recommended method: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
 * Alternative methods: [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
