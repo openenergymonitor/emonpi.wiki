@@ -16,11 +16,11 @@ The Image version can be identified in three ways:
 
 ***
 
-### [a.) Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
+### a.) [Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
 
-or
+### b.) Self install using the [EmonScripts](https://github.com/openenergymonitor/EmonScripts)
 
-### b.) Download image & flash to SD card:
+### c.) Download image & flash to SD card: (as at 17 Oct 19 only works for 16GB SD Cards - larger cards will have unused space)
 
 * Recommended method: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
 * Alternative methods: [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
@@ -29,7 +29,7 @@ or
 
 **Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware, it's very important this process is not interrupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 10min before switched or rebooting. See `~/data/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
 
-* Expand data partition to fill SD card: 
+* Expand data partition to fill SD card: (as at 17 Oct 19 this does not work)
  * By default the 'data' partition used to store Emoncms data is 1GB, this can be expanded to fill the remaining space on the SD card. This has already been done on shop bought emonPi / emonBase. To expand the data partition:
  * [Connect via SSH](https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexpand` and then follow prompts. 
 
