@@ -20,7 +20,7 @@ The Image version can be identified in three ways:
 
 ### b.) Self install using the [EmonScripts](https://github.com/openenergymonitor/EmonScripts)
 
-### c.) Download image & flash to SD card: 
+### c.) Download the [latest stable image](#emonsd-17oct19-stable) & flash to SD card: 
 
 **(as at 17 Oct 19 only works for 16GB SD Cards - larger cards will have unused space)**
 
