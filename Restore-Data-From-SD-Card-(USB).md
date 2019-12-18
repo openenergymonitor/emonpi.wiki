@@ -12,7 +12,7 @@ This process has not yet been fully released and is only currently available in 
 
 ## Restore data via SSH
 
-1. SSH into the Pi running the new image
+1. [SSH](https://guide.openenergymonitor.org/technical/credentials/#ssh) into the Pi running the new image
 2. Place the old SD card in a SD card reader and plug into any of the USB ports on the Pi running the new image.
 3. Navigate to directory `/opt/emoncms/modules/backup`
 ```
