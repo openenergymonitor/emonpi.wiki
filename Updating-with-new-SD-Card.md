@@ -28,7 +28,9 @@ To use the USB route, plug the old SD card (using an adapter) into a USB slot on
 
 Insert the new SD card & power up the device. Then wait, wait, wait, make a cup of coffee, wait, wait, wait… (lots of updates etc) - really do not rush this part it does take a while.
 
-Once the initial setup is complete, if you are on a wired connection you can just proceed to import your data. If not you will need to [setup your WiFi](https://guide.openenergymonitor.org/setup/connect/#1a-connect-to-wifi).
+If you do not have a wired ethernet connection you will need to [setup your WiFi](https://guide.openenergymonitor.org/setup/connect/#1a-connect-to-wifi). **Note** the updates will not happen until after you have connected the Pi to the Internet.
+
+Once the initial update and setup is complete, you can proceed to import your data.
 
 ## Restoring your system
 
