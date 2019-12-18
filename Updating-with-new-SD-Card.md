@@ -22,7 +22,7 @@ There are 2 options for a new card;
 
 Before you close down your current installation (you will get a small gap in your data), try and create a backup file using the EmonCMS backup module installed on many systems and available from the Web interface. If this fails, it is possible to install the backup module and run it manually (todo) but the USB route is a better one.
 
-To use the USB route, plug the old SD card (using an adapter) into a USB slot on the EmonPi, EmonBase or just a Pi and restore the data from there. This can also be used where there has been a corruption of the SD Card. (detailed instructions to follow).
+To use the USB route, plug the old SD card (using an adapter) into a USB slot on the EmonPi, EmonBase or just a Pi and restore the data from there. This can also be used where there has been a corruption of the SD Card.
 
 ## Initial boot
 
@@ -33,7 +33,7 @@ Once the initial setup is complete, if you are on a wired connection you can jus
 ## Restoring your system
 
 If the earlier backup was successful, this is the easiest route to restore your system.
-1. At the web interface, register as a new user
-2. Navigate to *Backup*
-3. Import backup file.
-4. Log in **with the original user credentials**
+1. At the web interface, register as a new user.
+    1. Navigate to *Backup* & import backup file 
+    1. or [Import from USB](https://github.com/openenergymonitor/emonpi/wiki/Restore-Data-From-SD-Card-(USB)).
+1. Log in **with the original user credentials**
