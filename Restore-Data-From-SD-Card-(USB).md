@@ -2,7 +2,7 @@
 
 # Restore EmonCMS Data & Settings From SD Card
 
-There are a number of occasions where the backup via the backup module fails or the SD Card suffers some corruption. In these cases the restore directly from the SD card may be possible.
+There are a number of occasions where the backup via the backup module fails or the SD Card suffers some corruption. In these cases the restore directly from the SD card may be possible. This is best done to a [fresh install](https://github.com/openenergymonitor/emonpi/wiki/Updating-with-new-SD-Card).
 
 This process has not yet been fully released and is only currently available in `master` branch of EmonCMS.
 
