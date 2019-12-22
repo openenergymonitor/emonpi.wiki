@@ -20,9 +20,7 @@ There are 2 options for a new card;
 
 ## Keeping your data
 
-Before you close down your current installation (you will get a small gap in your data), try and create a backup file using the EmonCMS backup module installed on many systems and available from the Web interface. If this fails, it is possible to install the backup module and run it manually (todo) but the USB route is a better one.
-
-To use the USB route, plug the old SD card (using an adapter) into a USB slot on the EmonPi, EmonBase or just a Pi and restore the data from there. This can also be used where there has been a corruption of the SD Card.
+Before you close down your current installation (you will get a small gap in your data), try and create a backup file using the EmonCMS backup module installed on many systems and available from the Web interface. If this fails, it is possible to install the backup module and run it manually (todo). Ther is a third method and that is to import the data directly from the old SD card. This can also be attempted where there has been a corruption of the SD Card (though success is not guaranteed.
 
 ## Initial boot
 
