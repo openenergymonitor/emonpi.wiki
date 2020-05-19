@@ -29,7 +29,7 @@ The Image version can be identified in three ways:
 
 * Connect Ethernet and boot Raspberry Pi 
 
-**Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware, it's very important this process is not interrupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 10min before switched or rebooting. See `~/data/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
+**Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware, it's very important this process is not interrupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 10min before switched or rebooting. See `/var/log/emoncms/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
 
 * Expand data partition to fill SD card: (as at 17 Oct 19 this does not work)
  * By default the 'data' partition used to store Emoncms data is 1GB, this can be expanded to fill the remaining space on the SD card. This has already been done on shop bought emonPi / emonBase. To expand the data partition:
