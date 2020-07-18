@@ -55,6 +55,14 @@ The information you need is the unit size (512 bytes) and the largest end block 
 
 `$ truncate --size=$[(3667967+1)*512] myimage.img`
 
+To mount an SD card image for testing:
+
+```
+$ sudo udisksctl loop-setup -f disk.img
+# Mapped file disk.img as /dev/loop0.
+$ sudo gparted /dev/loop0
+```
+
 * [Investigate more efficient ways to clone SD card](https://github.com/billw2/rpi-clone/)
 
 ***
