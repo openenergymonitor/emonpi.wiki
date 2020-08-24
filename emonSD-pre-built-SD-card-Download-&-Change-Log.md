@@ -96,7 +96,7 @@ Services
 	emoncms_mqtt :	 Active Running
 	feedwriter :	 Active Running - sleep 300s 533 feed points pending write
 	service-runner :	 Active Running
-	emonPiLCD :	 Inactive Dead
+	emonPiLCD :	 Active Running
 	redis-server :	 Active Running
 	mosquitto :	 Active Running
 	demandshaper :	 Activating Auto-restart
@@ -145,11 +145,6 @@ Disk
 		Total :	 50 MB
 		Used :	 2.02 MB
 		Free :	 47.98 MB
-		Write Load :	 n/a
-	/media/old_sd_root :	 Used: 48.04%
-		Total :	 4.13 GB
-		Used :	 1.99 GB
-		Free :	 1.95 GB
 		Write Load :	 n/a
 
 HTTP
