@@ -39,7 +39,7 @@ The Image version can be identified in three ways:
 
 ***
 
-## emonSD-24Jul20 (Beta)
+## emonSD-24Jul20 (Stable)
 
 #### Download (1.4 GB)
 
@@ -182,7 +182,7 @@ Pi
 
 ***
 
-## emonSD-17Oct19 (Stable)
+## emonSD-17Oct19
 
 [Forum Thread](https://community.openenergymonitor.org/t/emonsd-17oct19-release/12231)
 
