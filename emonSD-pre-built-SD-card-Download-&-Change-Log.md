@@ -45,7 +45,7 @@ The Image version can be identified in three ways:
 
 - [UK Server](http://files.openenergymonitor.org/emonSD-24Jul20.img.zip)
 
-(elidible for updates)
+(eligible for updates)
 ```
 (.img) MD5: 1db713787a1f3469fc3a1027767fd607
 (.zip) MD5: a160f746595872d30b735ab17e8a0b1c
