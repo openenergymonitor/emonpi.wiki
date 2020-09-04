@@ -28,7 +28,7 @@ cd /opt/emoncms/modules/backup
 
 **Next steps**: I’d like to make this script runnable from a button click in the emoncms UI to remove the need to use SSH.
 
-## Repairing the fielsystem on the Old SD Card
+## Repairing the filesystem on the Old SD Card
 
 1. Insert SD card in SD card reader and plug in to the emonPi/emonbase/raspberrypi running a fresh copy of the emonSD image.
 2. Attempt to recover the SD card partitions e.g:
