@@ -332,7 +332,6 @@ Pi
 - [UK Server](http://files.openenergymonitor.org/emonSD-30Oct18.zip)
 - [Canada Server](http://distanthost.com/oem/emonSD-30Oct18.zip)
 
-(elidible for updates)
 ```
 (.img) MD5: eb24460efcd8af7bc568415002581649
 (.zip) MD5: 0c6cbfc59403ba536ad7c0120bb687e5
