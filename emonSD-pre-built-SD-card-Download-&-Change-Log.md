@@ -332,6 +332,8 @@ Pi
 - [UK Server](http://files.openenergymonitor.org/emonSD-30Oct18.zip)
 - [Canada Server](http://distanthost.com/oem/emonSD-30Oct18.zip)
 
+Following the [release of emonSD-24Jul20](https://community.openenergymonitor.org/t/emonsd-24jul20-release/15170), this version is no longer eligible for updates. For more details see the [release notes](https://community.openenergymonitor.org/t/emonsd-24jul20-release/15170).
+
 ```
 (.img) MD5: eb24460efcd8af7bc568415002581649
 (.zip) MD5: 0c6cbfc59403ba536ad7c0120bb687e5
@@ -434,7 +436,8 @@ tmpfs            98M     0   98M   0% /run/user/1000
 
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
 
-(elidible for updates)
+Following the [release of emonSD-24Jul20](https://community.openenergymonitor.org/t/emonsd-24jul20-release/15170), this version is no longer eligible for updates. For more details see the [release notes](https://community.openenergymonitor.org/t/emonsd-24jul20-release/15170).
+
 ```
 (.img) MD5: 88f8ff9a5f7bc0e9b07012895a5cdd95
 (.zip) MD5: 6726564f379d0127052e8c30a3ffa534 
@@ -527,6 +530,7 @@ Modules	apache2handler | bcmath | bz2 | calendar | Core v5.6.30-0+deb8u1 | ctype
 
 [Download (824MB)](http://files.openenergymonitor.org/emonSD-07Nov16.zip) | [Mirror 1 (Canada)](http://www.distanthost.com/oem/emonSD-07Nov16.zip)
 
+Following the [release of emonSD-24Jul20](https://community.openenergymonitor.org/t/emonsd-24jul20-release/15170), this version is no longer eligible for updates. For more details see the [release notes](https://community.openenergymonitor.org/t/emonsd-24jul20-release/15170).
 
 [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-07nov16-beta/2137?u=glyn.hudson)
 
