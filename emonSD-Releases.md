@@ -672,26 +672,26 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 </details>
 
 ***
-# Setup emonSD
+# Getting started
 
-### a.) [Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
+### Option 1.) [Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
 
-### b.) Self install using the [EmonScripts](https://github.com/openenergymonitor/EmonScripts)
+or
 
-### c.) Download the [latest stable image](#emonsd-17oct19-stable) & flash to SD card: 
+### Option 2.) Self install using the [EmonScripts](https://github.com/openenergymonitor/EmonScripts)
 
-**(as at 17 Oct 19 only works for 16GB SD Cards - larger cards will have unused space)**
+or
 
-* Recommended method: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
+### Option 3.) Download the [latest stable image](#emonsd-17oct19-stable) & flash to a uSD card: 
+
+**Requires 16GB or larger Micro SD Card**
+
+a.) Recommended method: [Flash using Etcher tool](https://www.etcher.io/). See [forum discussion](https://community.openenergymonitor.org/t/using-etcher-tool-to-flash-emonsd-image-to-sd-card/1773)
 * Alternative methods: [Raspberry Pi SD card image flash guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
-* Connect Ethernet and boot Raspberry Pi 
+b.) Connect Ethernet and boot Raspberry Pi 
 
 **Important:** on the first ever boot of a fresh emonSD the system will run some automatic updates to update Emoncms and emonPi firmware, it's very important this process is not interrupted. On first boot please ensure an Internet connection (Ethernet ideally) and then leave the system for at least 10min before switched or rebooting. See `/var/log/emoncms/emonpiupdate.log` if you want to view the update log to check if it's finished. This step does not apply to fully assembled units purchased from the shop.
-
-* Expand data partition to fill SD card: (as at 17 Oct 19 this does not work)
- * By default the 'data' partition used to store Emoncms data is 1GB, this can be expanded to fill the remaining space on the SD card. This has already been done on shop bought emonPi / emonBase. To expand the data partition:
- * [Connect via SSH](https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexpand` and then follow prompts.
 
 See [**emonPi User Guide**](http://guide.openenergymonitor.org/setup) to continue setup. 
 
@@ -705,8 +705,6 @@ The Image version can be identified in three ways:
 
 **2. Emoncms admin interface** - view the emonSD version in the local Emoncms admin interface.
 
-**3. Look for a file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
+**3. Look for a file in /boot partition** for a file called `emonSD-XXX` in the FAT /boot partition:
 
 `$ sudo ls /boot | grep emonSD`
-
-16GB  recommended *(shop bought emonSD cards are expanded to 16GB)*
