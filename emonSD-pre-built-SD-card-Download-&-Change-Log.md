@@ -40,8 +40,13 @@ The Image version can be identified in three ways:
 ***
 
 <details>
-<summary>## emonSD-24Jul20 (Stable)</summary>
+<summary> 
+
+## emonSD-24Jul20 (Stable)
+
+</summary>
 <br>
+
 #### Download (1.4 GB)
 
 - [UK Server](http://files.openenergymonitor.org/emonSD-24Jul20.img.zip)
