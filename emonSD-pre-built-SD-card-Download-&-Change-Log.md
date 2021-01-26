@@ -39,6 +39,7 @@ The Image version can be identified in three ways:
 
 ***
 
+<details>
 <summary>## emonSD-24Jul20 (Stable)</summary>
 <br>
 #### Download (1.4 GB)
@@ -180,6 +181,7 @@ Pi
 
 ```
 <br>
+</details>
 ***
 
 ## emonSD-17Oct19
