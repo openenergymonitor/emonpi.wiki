@@ -2,6 +2,7 @@ emonSD is a pre-built SD card for Raspberry Pi to function as an OpenEnergyMonit
  
 
 ### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org)
+### [Purchase emonSD](https://shop.openenergymonitor.com/emonsd-pre-loaded-raspberry-pi-sd-card/)
 
 ***
 
