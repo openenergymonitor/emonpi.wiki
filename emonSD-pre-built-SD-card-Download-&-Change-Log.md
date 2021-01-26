@@ -40,11 +40,8 @@ The Image version can be identified in three ways:
 ***
 
 <details>
-<summary> 
+<summary> ## emonSD-24Jul20 (Stable)</summary>
 
-## emonSD-24Jul20 (Stable)
-
-</summary>
 <br>
 
 #### Download (1.4 GB)
