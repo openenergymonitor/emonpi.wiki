@@ -180,9 +180,8 @@ Pi
 	File-system :	 read-write
 
 ```
-<br>
 </details>
-***
+
 
 <details>
 <summary><b>emonSD-17Oct19</b></summary>
@@ -327,8 +326,6 @@ Pi
 ```
 </details>
 
-***
-
 <details>
 <summary><b>emonSD-30Oct18</b></summary>
 
@@ -434,11 +431,7 @@ tmpfs            98M     0   98M   0% /run/user/1000
 
 - Current bug in rpi-gpio 0.6.4 causes LCD push button to stop working, a solution is to continue using 0.6.3 `pip install RPi.GPIO==0.6.3`. [Open issue](https://github.com/RPi-Distro/python-gpiozero/issues/687).
 - Mosquitto 1.4.10 is included in this release, this is a downgrade from 1.4.14 included in the previous image (emonSD-26Oct17). This is because 1.4.10 is the current stable Stretch apt release. A newer version can be manually installed if required https://mosquitto.org/download/
-
-***
 </details>
-
-***
 
 <details>
 <summary><br>emonSD-26Oct17</b></summary>
@@ -531,8 +524,6 @@ PHP	Version	5.6.30-0+deb8u1 (Zend Version 2.6.0)
 Modules	apache2handler | bcmath | bz2 | calendar | Core v5.6.30-0+deb8u1 | ctype | curl | date v5.6.30-0+deb8u1 | dba | dio v0.0.4RC4 | dom v20031129 | ereg | exif v1.4 | fileinfo v1.0.5 | filter v0.11.0 | ftp | gettext | hash v1.0 | iconv | json v1.3.6 | libxml | mbstring | mcrypt | mhash | mosquitto v0.3.0 | mysql v1.0 | mysqli v0.1 | openssl | pcre | PDO v1.0.4dev | pdo_mysql v1.0.2 | Phar v2.0.2 | posix | readline v5.6.30-0+deb8u1 | redis v2.2.7 | Reflection | session | shmop | SimpleXML v0.1 | soap | sockets | SPL v0.2 | standard v5.6.30-0+deb8u1 | sysvmsg | sysvsem | sysvshm | tokenizer v0.1 | wddx | xml | xmlreader v0.1 | xmlwriter v0.1 | Zend OPcache v7.0.6-devFE | zip v1.12.5 | zlib v2.0 | 
 ```
 </details>
-
-***
 
 <details>
 <summary><b>emonSD-07Nov16</b></summary>
@@ -644,12 +635,9 @@ pi@emonpi:~ $ sudo systemctl disable nodered.service
 pi@emonpi:~ $ sudo systemctl disable emonPiLCD.service  
 pi@emonpi:~ $ sudo systemctl disable apache2.service  
 ```
-
 </details>
 
-***
-
-<detials>
+<details>
 <summary><b>emonSD-03May16- RELEASE</b></summary>
 
 [Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)
@@ -707,7 +695,7 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 *   2015-05-05 version of Raspbian 
 *   Mosquitto MQTT with no authentication (port closed) ****
 </details>
-***
+
 
 <details>
 <summary><b>emonpi-28may2015</b></summary>
@@ -717,5 +705,4 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 *   Shipped with first batch of Kickstarter backer units 
 *   Shipped on emonpi's May15-June15
 
-***
 </details>
