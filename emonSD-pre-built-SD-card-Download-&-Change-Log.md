@@ -40,7 +40,7 @@ The Image version can be identified in three ways:
 ***
 
 <details>
-<summary>**emonSD-24Jul20 (Stable)**</summary>
+<summary><b>emonSD-24Jul20 (Stable)</b></summary>
 
 #### Download (1.4 GB)
 
@@ -184,7 +184,8 @@ Pi
 </details>
 ***
 
-## emonSD-17Oct19
+<details>
+<summary><b>emonSD-17Oct19</b></summary>
 
 [Forum Thread](https://community.openenergymonitor.org/t/emonsd-17oct19-release/12231)
 
@@ -324,10 +325,12 @@ Pi
 	emonpiRelease :	 emonSD-17Oct19
 	File-system :	 read-write
 ```
+</details>
 
 ***
 
-## emonSD-30Oct18
+<details>
+<summary><b>emonSD-30Oct18</b></summary>
 
 #### Download (1.2GB)
 
@@ -433,8 +436,12 @@ tmpfs            98M     0   98M   0% /run/user/1000
 - Mosquitto 1.4.10 is included in this release, this is a downgrade from 1.4.14 included in the previous image (emonSD-26Oct17). This is because 1.4.10 is the current stable Stretch apt release. A newer version can be manually installed if required https://mosquitto.org/download/
 
 ***
+</details>
 
-### emonSD-26Oct17 
+***
+
+<details>
+<summary><br>emonSD-26Oct17</b></summary>
 
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
 
@@ -523,10 +530,12 @@ Total: 3.46 GB Used: 38.69 MB Free: 3.25 GB
 PHP	Version	5.6.30-0+deb8u1 (Zend Version 2.6.0)
 Modules	apache2handler | bcmath | bz2 | calendar | Core v5.6.30-0+deb8u1 | ctype | curl | date v5.6.30-0+deb8u1 | dba | dio v0.0.4RC4 | dom v20031129 | ereg | exif v1.4 | fileinfo v1.0.5 | filter v0.11.0 | ftp | gettext | hash v1.0 | iconv | json v1.3.6 | libxml | mbstring | mcrypt | mhash | mosquitto v0.3.0 | mysql v1.0 | mysqli v0.1 | openssl | pcre | PDO v1.0.4dev | pdo_mysql v1.0.2 | Phar v2.0.2 | posix | readline v5.6.30-0+deb8u1 | redis v2.2.7 | Reflection | session | shmop | SimpleXML v0.1 | soap | sockets | SPL v0.2 | standard v5.6.30-0+deb8u1 | sysvmsg | sysvsem | sysvshm | tokenizer v0.1 | wddx | xml | xmlreader v0.1 | xmlwriter v0.1 | Zend OPcache v7.0.6-devFE | zip v1.12.5 | zlib v2.0 | 
 ```
+</details>
 
 ***
 
-### emonSD-07Nov16
+<details>
+<summary><b>emonSD-07Nov16</b></summary>
 
 **RELEASE**
 
@@ -636,10 +645,12 @@ pi@emonpi:~ $ sudo systemctl disable emonPiLCD.service
 pi@emonpi:~ $ sudo systemctl disable apache2.service  
 ```
 
+</details>
 
 ***
 
-### emonSD-03May16- RELEASE
+<detials>
+<summary><b>emonSD-03May16- RELEASE</b></summary>
 
 [Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)
 
@@ -681,97 +692,13 @@ pi@emonpi:~ $ sudo systemctl disable nodered.service
 pi@emonpi:~ $ sudo systemctl disable emonPiLCD.service  
 pi@emonpi:~ $ sudo systemctl disable apache2.service  
 ```
+</details>
 
 ***
 
-### 29March16- RC2
 
-[Forum Discussion](https://openenergymonitor.org/emon/node/12437)
-
-```
-MD5 Checksum (zip): 15e5fef75dd9729c13ef9f9de1a290b2
-MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
-```
-
-*   Based on RASPBIAN JESSIE LITE (2015-11-21) `SSH user,pass:pi,emonpi2016`
-*   RasPi Firmware & packages updated to support Raspberry Pi3 & onboard Wifi ([RasPi3 BT disabled](https://blog.openenergymonitor.org/2016/03/raspberry-pi-3/))
-*   Emoncms V9.4 [stable branch](https://github.com/emoncms/emoncms/tree/stable)
-*   emonHub [emon-pi variant](github.com/openenergymonitor/emonhub) - now default HTTPS to Emoncms.org
-*   [MQTT LightWave RF OOK](https://github.com/openenergymonitor/lightwaverf-pi)
-*   [NodeRED 13.3 - with custom OEM setup](https://github.com/openenergymonitor/oem_node-red) *port:1880* `user,pass:emonpi,emonpi2016`
-*   [OpenHab 1.8.2 - with custom OEM setup](https://github.com/openenergymonitor/oem_openhab) *port:8080* `user,pass:pi,emonpi2016`
-*   Mosquitto MQTT server V1.4.8 with authentication *port:1883* `user,pass:emonpi,emonpimqtt2016`
-*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
-*   [Emoncms Wifi module](http://github.com/emoncms/wifi) - bug fixes: support for open-networks + SSID with spaces 
-*   [Support for HiLink GSM 3G USB dongle](http://github.com/openenergymonitor/huawei-hilink-status)
-*   [Beta Support for enabling wifiAP](https://github.com/openenergymonitor/emonpi/tree/master/wifiAP) `sudo wifiAP start | stop`
-*   emonPi LCD now displays signal strength from GSM HiLink dongle if connected 
-*   emonPi LCD script overhauled, much snappier page changing, bootup hang issue fixed 
-*   emonPi LCD now logs to /var/log/emonpilcd/emonpilcd
-*   SD card data partition expansion script included: `sudo emonSDexpand`
-*   [Emoncms Graph vis module](https://github.com/emoncms/graph) included and set as default feedviewer
-*   service-runner extended to include emonPi update as well as backup import/export. Real-time logviewer and responsive emonPi update starting
-*   [Backup & restore module fixes](https://github.com/emoncms/backup) Fix 20Mb import file PHP upload limit removed
-* Service-runner method for executing backup imports, exports and update process
-
-***
-
-### emonSD-20Feb16 - RC1 
-
-[Forum thread](https://openenergymonitor.org/emon/node/12212)
-
-*   Based on RASPBIAN JESSIE LITE (2015-11-21) 
-*   LightWave RF OOK
-*   NodeRED 
-*   OpenHab
-*   Mosquitto MQTT with authentication (port open) 
-*   Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
-
-*   Includes service-runner method for executing backup imports, exports and update process
-* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
-
-***
-
-### emonSD-16Feb16 - Beta2
-
-[Forum Thread](http://openenergymonitor.org/emon/node/12189)
-
-*   ****Based on RASPBIAN JESSIE LITE (2015-11-21) 
-*   LightWave RF OOK
-*   NodeRED 
-*   OpenHab
-*   Mosquitto MQTT with authentication (port open) 
-* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
-
-***
-
-### emonSD-12Feb16 - Alpha1
-
-[Forum Thread](http://openenergymonitor.org/emon/node/12164)
-
-*   Based on RASPBIAN JESSIE LITE (2015-11-21) 
-*   LightWave RF OOK
-*   NodeRED 
-*   OpenHab
-*   Mosquitto MQTT with authentication (port open) 
-* Nodes module depreciated in favour of [MQTT_input script](https://github.com/emoncms/emoncms/blob/master/scripts/phpmqtt_input.php) direct to Emoncms Inputs. see [MQTT info](https://github.com/emoncms/emoncms/blob/master/docs/RaspberryPi/MQTT.md) 
-
-***
-
-### emonSD-22Dec15 - Beta1
-
-[Forum Thread](http://openenergymonitor.org/emon/node/11799)
-
-*   Based on minibian lightweight Jessie (12-11-15) 
-*   Includes node module 
-*   LightWave RF OOK
-*   NodeRED 
-*   OpenHab
-*   Mosquitto MQTT with authentication (port open) 
-
-***
-
-### emonSD-17Jun15 - STABLE (old) 
+<details>
+<summary><b>emonSD-17Jun15 - STABLE (old)</b></summary>
 
 [Download](http://files.openenergymonitor.org/emonSD-17Jun2015.img.zip) | [Forum Thread](https://openenergymonitor.org/emon/node/10729)
 
@@ -779,10 +706,11 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   Emoncms V8 
 *   2015-05-05 version of Raspbian 
 *   Mosquitto MQTT with no authentication (port closed) ****
-
+</details>
 ***
 
-### emonpi-28may2015
+<details>
+<summary><b>emonpi-28may2015</b></summary>
 
 *   First emonPi release
 *   Emoncms V8
@@ -790,7 +718,4 @@ MD5 Checksum (.img): 78f6caaf926b255438367244f6faa71d
 *   Shipped on emonpi's May15-June15
 
 ***
-
-# Development 
-
-[Moved to emonSD-dev](https://github.com/openenergymonitor/emonpi/wiki/emonSD-dev)
+</details>
