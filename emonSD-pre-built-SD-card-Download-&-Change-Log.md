@@ -434,7 +434,7 @@ tmpfs            98M     0   98M   0% /run/user/1000
 </details>
 
 <details>
-<summary><br>emonSD-26Oct17</b></summary>
+<summary><b>emonSD-26Oct17</b></summary>
 
 [Download (1.4GB)](http://files.openenergymonitor.org/emonSD-26Oct17.img.zip)
 
