@@ -1,3 +1,3 @@
-## [emonSD Releases](https://github.com/openenergymonitor/emonpi/wiki/emonSD-pre-built-SD-card-Download-&-Change-Log)
+## [emonSD Releases](https://github.com/openenergymonitor/emonpi/wiki/emonSD-releases)
 
 ### [emonSD Development](https://github.com/openenergymonitor/emonpi/wiki/emonSD-dev)
