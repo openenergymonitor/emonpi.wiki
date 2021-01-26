@@ -1,7 +1,7 @@
 emonSD is a pre-built SD card for Raspberry Pi to function as an OpenEnergyMonitor emonPi / emonBase
  
 
-### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org)
+### [emonPi User Guide Setup Instructions](http://guide.openenergymonitor.org/setup)
 ### [Purchase emonSD](https://shop.openenergymonitor.com/emonsd-pre-loaded-raspberry-pi-sd-card/)
 
 ***
@@ -672,22 +672,7 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 </details>
 
 ***
-
-### Identify Image Version
-
-The Image version can be identified in three ways: 
-
-**1. emonPi LCD** - View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
-
-**2. Emoncms admin interface** - view the emonSD version in the local Emoncms admin interface.
-
-**3. Look for a file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
-
-`$ sudo ls /boot | grep emonSD`
-
-16GB  recommended *(shop bought emonSD cards are expanded to 16GB)*
-
-***
+# Setup emonSD
 
 ### a.) [Purchase pre-built SD card](https://shop.openenergymonitor.com/pre-loaded-emonsd-microsd-card-for-raspberry-pi/)
 
@@ -707,3 +692,21 @@ The Image version can be identified in three ways:
 * Expand data partition to fill SD card: (as at 17 Oct 19 this does not work)
  * By default the 'data' partition used to store Emoncms data is 1GB, this can be expanded to fill the remaining space on the SD card. This has already been done on shop bought emonPi / emonBase. To expand the data partition:
  * [Connect via SSH](https://guide.openenergymonitor.org/technical/credentials/#ssh) and run `$ sudo emonSDexpand` and then follow prompts.
+
+See [**emonPi User Guide**](http://guide.openenergymonitor.org/setup) to continue setup. 
+
+***
+
+### Identify Image Version
+
+The Image version can be identified in three ways: 
+
+**1. emonPi LCD** - View emonPi LCD at startup or press the LCD button the scroll through the pages until `emonSD-XX` is displayed.
+
+**2. Emoncms admin interface** - view the emonSD version in the local Emoncms admin interface.
+
+**3. Look for a file in /boot partition** - Requires SSH access or put the SD card into another computer. Look for a file called `emonSD-XXX` in the FAT /boot partition:
+
+`$ sudo ls /boot | grep emonSD`
+
+16GB  recommended *(shop bought emonSD cards are expanded to 16GB)*
