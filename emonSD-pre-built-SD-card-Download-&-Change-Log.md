@@ -11,7 +11,7 @@ emonSD is a pre-built SD card for Raspberry Pi to function as an OpenEnergyMonit
 
 #### Download (1.4 GB)
 
-- [UK Server](http://files.openenergymonitor.org/emonSD-24Jul20.img.zip)
+- [UK Server](https://openenergymonitor.org/files/emonSD-24Jul20.img.zip)
 
 (eligible for updates)
 ```
@@ -682,7 +682,7 @@ or
 
 or
 
-### Option 3.) Download the [latest stable image](#emonsd-17oct19-stable) & flash to a uSD card: 
+### Option 3.) Download the latest stable image (See 'emonSD-24Jul20 (Stable)' at the top of this page) & flash to a Micro SD card: 
 
 **Requires 16GB or larger Micro SD Card**
 
