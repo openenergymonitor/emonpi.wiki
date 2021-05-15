@@ -626,7 +626,7 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 </details>
 
 <details>
-<summary><b>emonSD-03May16- RELEASE</b></summary>
+<summary><b>emonSD-03May16</b></summary>
 
 [Download (1.7GB)](http://files.openenergymonitor.org/emonSD-03May16.img.zip) | [UK Mirror 1](http://217.9.195.227/files/emonSD-03May16.img.zip) | [Forum Discussion](https://community.openenergymonitor.org/t/emonsd-03may16-release/145)
 
@@ -671,7 +671,7 @@ pi@emonpi:~ $ sudo systemctl disable apache2.service
 </details>
 
 <details>
-<summary><b>emonSD-17Jun15 - STABLE (old)</b></summary>
+<summary><b>emonSD-17Jun15</b></summary>
 
 [Download](http://files.openenergymonitor.org/emonSD-17Jun2015.img.zip) | [Forum Thread](https://openenergymonitor.org/emon/node/10729)
 
