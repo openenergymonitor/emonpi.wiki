@@ -7,6 +7,27 @@ emonSD is a pre-built SD card for Raspberry Pi to function as an OpenEnergyMonit
 ***
 
 <details>
+<summary><b>emonSD-08May21 (Beta)</b></summary>
+
+#### Download (1.4 GB)
+
+- [UK Server](https://openenergymonitor.org/files/emonSD-08May21.zip)
+
+(eligible for updates)
+```
+(.zip) MD5: 82e2ba6a281db539dc1e814b96b4b37b
+```
+- Built using EmonScripts emoncms installation script, see<br> [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
+- Based on Debian Raspberry Pi OS (32-bit) Lite, 2021-03-04
+- Compatible with Raspberry Pi 3, 3B+ & 4
+- Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
+- Log partition `/var/log` mounted as tmpfs using log2ram, now persistent after reboot
+- [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
+
+</details>
+
+
+<details>
 <summary><b>emonSD-24Jul20 (Stable)</b></summary>
 
 #### Download (1.4 GB)
