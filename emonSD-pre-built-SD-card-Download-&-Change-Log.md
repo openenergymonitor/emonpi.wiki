@@ -24,8 +24,6 @@ emonSD is a pre-built SD card for Raspberry Pi to function as an OpenEnergyMonit
 - Log partition `/var/log` mounted as tmpfs using log2ram, now persistent after reboot
 - [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
 
-</details>
-
 **Kernel**
 ```
 $ uname -a
