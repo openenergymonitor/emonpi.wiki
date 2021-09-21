@@ -26,73 +26,35 @@ emonSD is a pre-built SD card for Raspberry Pi to function as an OpenEnergyMonit
 
 </details>
 
-<details>
-<summary><b>emonSD-08May21</b></summary>
-
-#### Download (1.7 GB)
-
-- [UK Server](https://openenergymonitor.org/files/emonSD-08May21.zip)
-
-(eligible for updates)
-```
-(.zip) MD5: 82e2ba6a281db539dc1e814b96b4b37b
-```
-- Built using EmonScripts emoncms installation script, see<br> [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
-- Based on Debian Raspberry Pi OS (32-bit) Lite, 2021-03-04
-- Compatible with Raspberry Pi 3, 3B+ & 4
-- Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
-- Log partition `/var/log` mounted as tmpfs using log2ram, now persistent after reboot
-- [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
-
-</details>
-
-
-<details>
-<summary><b>emonSD-24Jul20</b></summary>
-
-#### Download (1.4 GB)
-
-- [UK Server](https://openenergymonitor.org/files/emonSD-24Jul20.img.zip)
-
-(eligible for updates)
-```
-(.img) MD5: 1db713787a1f3469fc3a1027767fd607
-(.zip) MD5: a160f746595872d30b735ab17e8a0b1c
-```
-- Built using EmonScripts emoncms installation script, see<br> [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
-- Based on Debian Raspberry Pi OS (32-bit) Lite, 2020-05-27
-- Compatible with Raspberry Pi 3, 3B+ & 4
-- Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
-- Log partition `/var/log` mounted as tmpfs using log2ram, now persistent after reboot
-- [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
-
 **Kernel**
 ```
 $ uname -a
-Linux emonpi 5.4.51-v7l+ #1333 SMP Mon Aug 10 16:51:40 BST 2020 armv7l GNU/Linux
+Linux emonpi 5.10.17-v7+ #1421 SMP Thu May 27 13:59:01 BST 2021 armv7l GNU/Linux
 
 $ sudo /opt/vc/bin/vcgencmd version
-Aug  6 2020 16:22:25 
+May 27 2021 14:04:13 
 Copyright (c) 2012 Broadcom
-version af3edc2de473197cdfe1ff5a8ff2d34095d5b336 (clean) (release) (start)
+version 7d9a298cda813f747b51fe17e1e417e7bf5ca94d (clean) (release) (start)
+
 ```
 **File System**
 ```
 $ df -h
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       4.1G  2.0G  1.9G  52% /
-devtmpfs        299M     0  299M   0% /dev
-tmpfs           428M     0  428M   0% /dev/shm
-tmpfs           428M  5.9M  422M   2% /run
+/dev/root       4.1G  2.1G  1.9G  52% /
+devtmpfs        430M     0  430M   0% /dev
+tmpfs           463M     0  463M   0% /dev/shm
+tmpfs           463M   47M  416M  11% /run
 tmpfs           5.0M  4.0K  5.0M   1% /run/lock
-tmpfs           428M     0  428M   0% /sys/fs/cgroup
-tmpfs           1.0M   12K 1012K   2% /var/lib/php/sessions
+tmpfs           463M     0  463M   0% /sys/fs/cgroup
+tmpfs            30M     0   30M   0% /tmp
 tmpfs           1.0M     0  1.0M   0% /var/tmp
-tmpfs            30M   16K   30M   1% /tmp
-/dev/mmcblk0p1  253M   54M  199M  22% /boot
-/dev/mmcblk0p3   10G  5.3M  9.5G   1% /var/opt/emoncms
-log2ram          50M  2.1M   48M   5% /var/log
-tmpfs            86M     0   86M   0% /run/user/1000
+tmpfs           1.0M  4.0K 1020K   1% /var/lib/php/sessions
+/dev/mmcblk0p3  9.9G  1.8G  7.6G  20% /var/opt/emoncms
+/dev/mmcblk0p1  253M   48M  205M  19% /boot
+log2ram          50M  4.2M   46M   9% /var/log
+tmpfs            93M     0   93M   0% /run/user/1000
+
 ```
 **Emoncms**
 
@@ -187,6 +149,181 @@ Pi
 	emonpiRelease :	 emonSD-24Jul20
 	File-system :	 read-write
 
+```
+</details>
+
+<details>
+<summary><b>emonSD-08May21</b></summary>
+
+#### Download (1.7 GB)
+
+- [UK Server](https://openenergymonitor.org/files/emonSD-08May21.zip)
+
+(eligible for updates)
+```
+(.zip) MD5: 82e2ba6a281db539dc1e814b96b4b37b
+```
+- Built using EmonScripts emoncms installation script, see<br> [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
+- Based on Debian Raspberry Pi OS (32-bit) Lite, 2021-03-04
+- Compatible with Raspberry Pi 3, 3B+ & 4
+- Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
+- Log partition `/var/log` mounted as tmpfs using log2ram, now persistent after reboot
+- [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
+
+</details>
+
+
+<details>
+<summary><b>emonSD-24Jul20</b></summary>
+
+#### Download (1.4 GB)
+
+- [UK Server](https://openenergymonitor.org/files/emonSD-24Jul20.img.zip)
+
+(eligible for updates)
+```
+(.img) MD5: 1db713787a1f3469fc3a1027767fd607
+(.zip) MD5: a160f746595872d30b735ab17e8a0b1c
+```
+- Built using EmonScripts emoncms installation script, see<br> [https://github.com/openenergymonitor/EmonScripts](https://github.com/openenergymonitor/EmonScripts).
+- Based on Debian Raspberry Pi OS (32-bit) Lite, 2020-05-27
+- Compatible with Raspberry Pi 3, 3B+ & 4
+- Emoncms data is logged to low-write ext2 partition mounted in `/var/opt/emoncms`
+- Log partition `/var/log` mounted as tmpfs using log2ram, now persistent after reboot
+- [SSH access disabled by default](https://community.openenergymonitor.org/t/emonpi-ssh-disabled-by-default/8847), long press emonPi LCD push button for 5s to enable. Or create file `/boot/ssh` in FAT partition.
+
+**Kernel**
+```
+$ uname -a
+Linux emonpi 5.4.51-v7l+ #1333 SMP Mon Aug 10 16:51:40 BST 2020 armv7l GNU/Linux
+
+$ sudo /opt/vc/bin/vcgencmd version
+Aug  6 2020 16:22:25 
+Copyright (c) 2012 Broadcom
+version af3edc2de473197cdfe1ff5a8ff2d34095d5b336 (clean) (release) (start)
+```
+**File System**
+```
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       4.1G  2.0G  1.9G  52% /
+devtmpfs        299M     0  299M   0% /dev
+tmpfs           428M     0  428M   0% /dev/shm
+tmpfs           428M  5.9M  422M   2% /run
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           428M     0  428M   0% /sys/fs/cgroup
+tmpfs           1.0M   12K 1012K   2% /var/lib/php/sessions
+tmpfs           1.0M     0  1.0M   0% /var/tmp
+tmpfs            30M   16K   30M   1% /tmp
+/dev/mmcblk0p1  253M   54M  199M  22% /boot
+/dev/mmcblk0p3   10G  5.3M  9.5G   1% /var/opt/emoncms
+log2ram          50M  2.1M   48M   5% /var/log
+tmpfs            86M     0   86M   0% /run/user/1000
+```
+**Emoncms**
+
+```
+Server Information
+-----------------------
+
+Services
+	emonhub :	 Active Running                  
+	emoncms_mqtt :	 Active Running                  
+	feedwriter :	 Active Running - sleep 300s 0 feed points pending write
+	service-runner :	 Active Running                  
+	emonPiLCD :	 Failed Failed                  
+	redis-server :	 Active Running                  
+	mosquitto :	 Active Running                  
+	demandshaper :	 Active Running                  
+Emoncms
+	Version :	 low-write 10.8.1
+	Git :	 
+		URL :	 https://github.com/emoncms/emoncms.git
+		Branch :	 * stable
+		Describe :	 10.8.1
+	Components :	 Emoncms Core v10.8.1 | App v2.3.2 | EmonHub Config v2.1.1 | Dashboard v2.1.5 | Device v2.1.2 | Graph v2.1.1 | Network Setup v1.0.2 | WiFi v2.1.0 | Backup v2.3.2 | DemandShaper v2.2.2 | Postprocess v2.2.2 | Sync v2.1.1 | Usefulscripts v2.3.7 | EmonScripts v1.3.9 | RFM2Pi v1.4.1 | Avrdude-rpi v1.0.0 | Emonhub v2.3.1 | EmonPi v2.9.4
+
+Server
+	OS :	 Linux 5.10.17-v7+
+	Host :	 emonpi | emonpi | (192.168.1.120)
+	Date :	 2021-09-21 17:51:13 BST
+	Uptime :	 17:51:13 up 54 days, 18:53,  1 user,  load average: 0.61, 0.48, 0.48
+
+Memory
+	RAM :	 Used: 20.02%
+		Total :	 924.21 MB
+		Used :	 185 MB
+		Free :	 739.21 MB
+	Swap :	 Used: 0.00%
+		Total :	 100 MB
+		Used :	 0 B
+		Free :	 100 MB
+Write Load Period
+Disk
+	/ :	 Used: 49.40%
+		Total :	 4.07 GB
+		Used :	 2.01 GB
+		Free :	 1.86 GB
+		Write Load :	 814.53 B/s (26 days 20 hours 33 mins)
+	/var/opt/emoncms :	 Used: 18.06%
+		Total :	 9.84 GB
+		Used :	 1.78 GB
+		Free :	 7.56 GB
+		Write Load :	 295.85 B/s (26 days 20 hours 33 mins)
+	/boot :	 Used: 18.90%
+		Total :	 252.05 MB
+		Used :	 47.65 MB
+		Free :	 204.4 MB
+		Write Load :	 0.01 B/s (26 days 20 hours 33 mins)
+	/var/log :	 Used: 8.30%
+		Total :	 50 MB
+		Used :	 4.15 MB
+		Free :	 45.85 MB
+		Write Load :	 n/a
+
+HTTP
+	Server :	 Apache/2.4.38 (Raspbian) HTTP/1.1 CGI/1.1 80
+
+MySQL
+	Version :	 5.5.5-10.3.29-MariaDB-0+deb10u1
+	Host :	 127.0.0.1 (127.0.0.1)
+	Date :	 2021-09-21 17:51:13 (UTC 01:00‌​)
+	Stats :	 Uptime: 4733656  Threads: 12  Questions: 281610  Slow queries: 0  Opens: 60  Flush tables: 1  Open tables: 53  Queries per second avg: 0.059
+
+Redis
+	Version :	 
+		Redis Server :	 5.0.3
+		PHP Redis :	 5.3.4
+	Host :	 localhost:6379
+	Size :	 408 keys (787.93K)
+	Uptime :	 54 days
+MQTT Server
+	Version :	 Mosquitto 1.5.7
+	Host :	 localhost:1883 (127.0.0.1)
+
+PHP
+	Version :	 7.3.29-1~deb10u1 (Zend Version 3.3.29)
+	Modules :	 apache2handlercalendar Core ctype curl date dom v20031129exif fileinfo filter ftp gd gettext hash iconv json v1.7.0libxml mbstring mosquitto v0.4.0mysqli mysqlnd vmysqlnd 5.0.12-dev - 20150407 - $Id: 7cc7cc96e675f6d72e5cf0f267f48e167c2abb23 $openssl pcre PDO pdo_mysql Phar posix readline redis v5.3.4Reflection session shmop SimpleXML sockets sodium SPL standard sysvmsg sysvsem sysvshm tokenizer wddx xml xmlreader xmlwriter xsl Zend OPcache zlib 
+Pi
+	Model :	 Raspberry Pi 3 Model B Rev 1.2 - 1GB (Sony UK)
+	Serial num. :	 B6918B05
+	CPU Temperature :	 49.39°C
+	GPU Temperature :	 48.3°C
+	emonpiRelease :	 emonSD-21Jul21
+	File-system :	 read-write
+
+Client Information
+-----------------------
+
+HTTP
+	Browser :	 Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:92.0) Gecko/20100101 Firefox/92.0
+	Language :	 en-GB,en;q=0.5
+
+Window
+	Size :	 1836 x 898
+
+Screen
+	Resolution :	 1920 x 1080
 ```
 </details>
 
