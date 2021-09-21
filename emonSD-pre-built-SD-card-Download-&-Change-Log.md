@@ -237,91 +237,91 @@ Server Information
 -----------------------
 
 Services
-	emonhub :	 Active Running                  
-	emoncms_mqtt :	 Active Running                  
-	feedwriter :	 Active Running - sleep 300s 0 feed points pending write
-	service-runner :	 Active Running                  
-	emonPiLCD :	 Failed Failed                  
-	redis-server :	 Active Running                  
-	mosquitto :	 Active Running                  
-	demandshaper :	 Active Running                  
+	emonhub :	 Active Running
+	emoncms_mqtt :	 Active Running
+	feedwriter :	 Active Running - sleep 300s 533 feed points pending write
+	service-runner :	 Active Running
+	emonPiLCD :	 Active Running
+	redis-server :	 Active Running
+	mosquitto :	 Active Running
+	demandshaper :	 Activating Auto-restart
+
 Emoncms
-	Version :	 low-write 10.8.1
+	Version :	 low-write 10.2.5
+	Modules :	 Administration | App v2.1.6 | Backup v2.2.4 | EmonHub Config v2.0.5 | Dashboard v2.0.8 | DemandShaper v1.2.6 | Device v2.0.6 | EventProcesses | Feed | Graph v2.0.9 | Input | Postprocess v2.1.4 | CoreProcess | Schedule | Network Setup v1.0.0 | sync | Time | User | Visualisation | WiFi v2.0.3
 	Git :	 
 		URL :	 https://github.com/emoncms/emoncms.git
 		Branch :	 * stable
-		Describe :	 10.8.1
-	Components :	 Emoncms Core v10.8.1 | App v2.3.2 | EmonHub Config v2.1.1 | Dashboard v2.1.5 | Device v2.1.2 | Graph v2.1.1 | Network Setup v1.0.2 | WiFi v2.1.0 | Backup v2.3.2 | DemandShaper v2.2.2 | Postprocess v2.2.2 | Sync v2.1.1 | Usefulscripts v2.3.7 | EmonScripts v1.3.9 | RFM2Pi v1.4.1 | Avrdude-rpi v1.0.0 | Emonhub v2.3.1 | EmonPi v2.9.4
+		Describe :	 10.2.5
 
 Server
-	OS :	 Linux 5.10.17-v7+
-	Host :	 emonpi | emonpi | (192.168.1.120)
-	Date :	 2021-09-21 17:51:13 BST
-	Uptime :	 17:51:13 up 54 days, 18:53,  1 user,  load average: 0.61, 0.48, 0.48
+	OS :	 Linux 5.4.51-v7l+
+	Host :	 emonpi | emonpi | (192.168.1.64)
+	Date :	 2020-08-24 14:07:33 BST
+	Uptime :	 14:07:33 up 51 min,  1 user,  load average: 0.19, 0.12, 0.21
 
 Memory
-	RAM :	 Used: 20.02%
-		Total :	 924.21 MB
-		Used :	 185 MB
-		Free :	 739.21 MB
-	Swap :	 Used: 0.00%
+	RAM :	 Used: 21.84%
+		Total :	 855.19 MB
+		Used :	 186.82 MB
+		Free :	 668.38 MB
+	Swap :	 Used: 0.75%
 		Total :	 100 MB
-		Used :	 0 B
-		Free :	 100 MB
+		Used :	 768 KB
+		Free :	 99.25 MB
 Write Load Period
 Disk
-	/ :	 Used: 49.40%
-		Total :	 4.07 GB
-		Used :	 2.01 GB
-		Free :	 1.86 GB
-		Write Load :	 814.53 B/s (26 days 20 hours 33 mins)
-	/var/opt/emoncms :	 Used: 18.06%
-		Total :	 9.84 GB
-		Used :	 1.78 GB
-		Free :	 7.56 GB
-		Write Load :	 295.85 B/s (26 days 20 hours 33 mins)
-	/boot :	 Used: 18.90%
+	/ :	 Used: 49.08%
+		Total :	 4.06 GB
+		Used :	 1.99 GB
+		Free :	 1.87 GB
+		Write Load :	 63.14 B/s (33 mins)
+	/boot :	 Used: 21.15%
 		Total :	 252.05 MB
-		Used :	 47.65 MB
-		Free :	 204.4 MB
-		Write Load :	 0.01 B/s (26 days 20 hours 33 mins)
-	/var/log :	 Used: 8.30%
+		Used :	 53.32 MB
+		Free :	 198.73 MB
+		Write Load :	 0 B/s (33 mins)
+	/var/opt/emoncms :	 Used: 8.13%
+		Total :	 9.84 GB
+		Used :	 819.75 MB
+		Free :	 8.54 GB
+		Write Load :	 360.51 B/s (33 mins)
+	/var/log :	 Used: 4.04%
 		Total :	 50 MB
-		Used :	 4.15 MB
-		Free :	 45.85 MB
+		Used :	 2.02 MB
+		Free :	 47.98 MB
 		Write Load :	 n/a
 
 HTTP
 	Server :	 Apache/2.4.38 (Raspbian) HTTP/1.1 CGI/1.1 80
 
 MySQL
-	Version :	 5.5.5-10.3.29-MariaDB-0+deb10u1
-	Host :	 127.0.0.1 (127.0.0.1)
-	Date :	 2021-09-21 17:51:13 (UTC 01:00‌​)
-	Stats :	 Uptime: 4733656  Threads: 12  Questions: 281610  Slow queries: 0  Opens: 60  Flush tables: 1  Open tables: 53  Queries per second avg: 0.059
+	Version :	 5.5.5-10.3.23-MariaDB-0+deb10u1
+	Host :	 localhost:6379 (127.0.0.1)
+	Date :	 2020-08-24 14:07:33 (UTC 01:00‌​)
+	Stats :	 Uptime: 2895  Threads: 12  Questions: 4079  Slow queries: 0  Opens: 57  Flush tables: 1  Open tables: 51  Queries per second avg: 1.408
 
 Redis
 	Version :	 
 		Redis Server :	 5.0.3
-		PHP Redis :	 5.3.4
+		PHP Redis :	 5.3.1
 	Host :	 localhost:6379
-	Size :	 408 keys (787.93K)
-	Uptime :	 54 days
+	Size :	 514 keys (849.12K)
+	Uptime :	 4 days
 MQTT Server
 	Version :	 Mosquitto 1.5.7
 	Host :	 localhost:1883 (127.0.0.1)
 
 PHP
-	Version :	 7.3.29-1~deb10u1 (Zend Version 3.3.29)
-	Modules :	 apache2handlercalendar Core ctype curl date dom v20031129exif fileinfo filter ftp gd gettext hash iconv json v1.7.0libxml mbstring mosquitto v0.4.0mysqli mysqlnd vmysqlnd 5.0.12-dev - 20150407 - $Id: 7cc7cc96e675f6d72e5cf0f267f48e167c2abb23 $openssl pcre PDO pdo_mysql Phar posix readline redis v5.3.4Reflection session shmop SimpleXML sockets sodium SPL standard sysvmsg sysvsem sysvshm tokenizer wddx xml xmlreader xmlwriter xsl Zend OPcache zlib 
+	Version :	 7.3.19-1~deb10u1 (Zend Version 3.3.19)
+	Modules :	 apache2handlercalendar Core ctype curl date dom v20031129exif fileinfo filter ftp gd gettext hash iconv json v1.7.0libxml mbstring mosquitto v0.4.0mysqli mysqlnd vmysqlnd 5.0.12-dev - 20150407 - $Id: 7cc7cc96e675f6d72e5cf0f267f48e167c2abb23 $openssl pcre PDO pdo_mysql Phar posix readline redis v5.3.1Reflection session shmop SimpleXML sockets sodium SPL standard sysvmsg sysvsem sysvshm tokenizer wddx xml xmlreader xmlwriter xsl Zend OPcache zlib 
 Pi
-	Model :	 Raspberry Pi 3 Model B Rev 1.2 - 1GB (Sony UK)
-	Serial num. :	 B6918B05
-	CPU Temperature :	 49.39°C
-	GPU Temperature :	 48.3°C
-	emonpiRelease :	 emonSD-21Jul21
+	Model :	 Raspberry Pi 4 Model B Rev 1.1 - 1GB (Sony UK)
+	Serial num. :	 10000000EA26C808
+	CPU Temperature :	 49.17°C
+	GPU Temperature :	 49.0°C
+	emonpiRelease :	 emonSD-24Jul20
 	File-system :	 read-write
-
 
 ```
 </details>
